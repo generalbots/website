@@ -678,6 +678,7 @@ footer nav a::after{content:"";position:absolute;inset:50% 0 auto;height:40px;tr
 <div style="display:flex;gap:4px">
 <sc-for as="p" hint-placeholder-count="7" list="{{ apPats }}"><button aria-label="{{ p.label }}" sc-camel-on-click="{{ p.pick }}" style="width:26px;height:26px;padding:0;cursor:pointer;border:1px solid {{ p.bd }};background-color:{{ p.base }};background-image:{{ p.img }};background-size:{{ p.size }};background-position:{{ p.pos }}" title="{{ p.label }}"></button></sc-for>
 </div>
+<div aria-hidden="true" data-appreview="1" style="width:26px;height:26px;flex:none;box-sizing:border-box;border:1px solid var(--gb-262626);background-color:var(--g-bg,#fafafa);background-image:var(--g-pattern);background-size:var(--g-pattern-size);background-position:var(--g-pattern-pos)"></div>
 </div>
 <div style="width:1px;align-self:stretch;background:var(--gb-1f1f1f)"></div>
 <sc-for as="sl" hint-placeholder-count="2" list="{{ apSliders }}">
@@ -713,6 +714,7 @@ footer nav a::after{content:"";position:absolute;inset:50% 0 auto;height:40px;tr
 <div style="display:flex;gap:4px">
 <sc-for as="p" hint-placeholder-count="7" list="{{ apPats }}"><button aria-label="{{ p.label }}" sc-camel-on-click="{{ p.pick }}" style="width:26px;height:26px;padding:0;cursor:pointer;border:1px solid {{ p.bd }};background-color:{{ p.base }};background-image:{{ p.img }};background-size:{{ p.size }};background-position:{{ p.pos }}" title="{{ p.label }}"></button></sc-for>
 </div>
+<div aria-hidden="true" data-appreview="1" style="width:26px;height:26px;flex:none;box-sizing:border-box;border:1px solid var(--gb-262626);background-color:var(--g-bg,#fafafa);background-image:var(--g-pattern);background-size:var(--g-pattern-size);background-position:var(--g-pattern-pos)"></div>
 </div>
 <div style="width:1px;align-self:stretch;background:var(--gb-1f1f1f)"></div>
 <sc-for as="sl" hint-placeholder-count="2" list="{{ apSliders }}">
@@ -1657,26 +1659,26 @@ class Component extends DCLogic {
   inkFor(hex, dk) { const [L, C, H] = this.okl(hex), bg = dk ? "#111111" : "#fafafa"; let l = L, out = hex, i = 0; while (this.contrast(out, bg) < 4.6 && i++ < 90) { l += dk ? 0.01 : -0.01; out = this.okHex(l, Math.min(C, 0.2), H); } return out; }
   pat(name, s, g, g2, A) {
     const px = n => Math.round(n * s * 10) / 10 + "px", sq = n => px(n) + " " + px(n);
-    const Lg = col => `linear-gradient(${col} 1px, transparent 1px), linear-gradient(90deg, ${col} 1px, transparent 1px)`;
+    const Lg = col => `linear-gradient(${col} ${px(1)}, transparent ${px(1)}), linear-gradient(90deg, ${col} ${px(1)}, transparent ${px(1)})`;
     switch (name) {
       case "Nenhum": return ["none", "auto", "0 0"];
-      case "Micropontos": return [`radial-gradient(${g} .7px, transparent 1px)`, sq(7), "0 0"];
+      case "Micropontos": return [`radial-gradient(${g} ${px(0.7)}, transparent ${px(1)})`, sq(7), "0 0"];
       case "Grade": return [Lg(g2), sq(24), "0 0"];
       case "Planta": return [`${Lg(g)}, ${Lg(g2)}`, `${sq(96)}, ${sq(96)}, ${sq(16)}, ${sq(16)}`, `${px(56)} ${px(56)}`];
-      case "Tecido": return [`repeating-linear-gradient(45deg, ${g2} 0 1px, transparent 1px ${px(9)}), repeating-linear-gradient(-45deg, ${g2} 0 1px, transparent 1px ${px(9)})`, "auto", "0 0"];
+      case "Tecido": return [`repeating-linear-gradient(45deg, ${g2} 0 ${px(1)}, transparent ${px(1)} ${px(9)}), repeating-linear-gradient(-45deg, ${g2} 0 ${px(1)}, transparent ${px(1)} ${px(9)})`, "auto", "0 0"];
       case "Mosaico": return [`${Lg(g2)}, linear-gradient(45deg, ${g2} 25%, transparent 25% 75%, ${g2} 75%)`, `${sq(14)}, ${sq(14)}, ${sq(28)}`, "0 0"];
-      default: return [`radial-gradient(${g} 1px, transparent 1.3px)`, sq(16), "0 0"];
+      default: return [`radial-gradient(${g} ${px(1)}, transparent ${px(1.3)})`, sq(16), "0 0"];
     }
   }
   siteLight() { var t = document.documentElement.dataset.theme || 'system'; return t === 'light' || (t === 'system' && window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches); }
   ap() { var base = { ...Component.AP0 }; if (this.siteLight()) { base.dark = false; base.acc = this.okHex(0.799, 0.15, this.okl(base.acc)[2]); } return { ...base, ...(this.state.ap || {}) }; }
   setAp(k, v) { this.setState(s => ({ ap: { ...(s.ap || {}), [k]: v } })); }
-  applyChat() { document.querySelectorAll("[data-chatmod],[data-oficina],[data-ofstrip],[data-illus],[data-maqmod],[data-recmod],[data-recnav],[data-convnav]").forEach(el => this.applyTo(el)); }
+  applyChat() { document.querySelectorAll("[data-appearance],[data-chatmod],[data-oficina],[data-ofstrip],[data-illus],[data-maqmod],[data-recmod],[data-recnav],[data-convnav]").forEach(el => this.applyTo(el)); }
   applyTo(el) {
-    const e = this.ap(), dk = e.dark, r = el.style;
+    const e = this.ap(), dk = e.dark, r = el.style, op = e.op / 100;
     const P = dk
-      ? { frame: "#000000", bg: "#050505", sf: "#080808", fill: "#141414", ln: "#202020", ink: "#ededed", tx: "#a1a1a1", mu: "#8a8a8a", ok: "#4ade80", dng: "#fca5a5", pat: `rgba(255,255,255,${(0.11 * e.op / 100).toFixed(3)})`, pat2: `rgba(255,255,255,${(0.05 * e.op / 100).toFixed(3)})` }
-      : { frame: "#f0f0f0", bg: "#fafafa", sf: "#ffffff", fill: "#f2f2f2", ln: "#e8e8e8", ink: "#171717", tx: "#4d4d4d", mu: "#737373", ok: "#15803d", dng: "#b91c1c", pat: `rgba(0,0,0,${(0.11 * e.op / 100).toFixed(3)})`, pat2: `rgba(0,0,0,${(0.045 * e.op / 100).toFixed(3)})` };
+      ? { frame: "#000000", bg: "#050505", sf: "#080808", fill: "#141414", ln: "#202020", ink: "#ededed", tx: "#a1a1a1", mu: "#8a8a8a", ok: "#4ade80", dng: "#fca5a5", pat: `rgba(255,255,255,${(0.22 * op).toFixed(3)})`, pat2: `rgba(255,255,255,${(0.10 * op).toFixed(3)})` }
+      : { frame: "#f0f0f0", bg: "#fafafa", sf: "#ffffff", fill: "#f2f2f2", ln: "#e8e8e8", ink: "#171717", tx: "#4d4d4d", mu: "#737373", ok: "#15803d", dng: "#b91c1c", pat: `rgba(0,0,0,${(0.22 * op).toFixed(3)})`, pat2: `rgba(0,0,0,${(0.09 * op).toFixed(3)})` };
     Object.keys(P).forEach(k => r.setProperty("--g-" + k, P[k]));
     const L = this.lum(e.acc);
     r.setProperty("--g-acc", e.acc);

@@ -1,12 +1,19 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.13** (2026-11-28)
+**Current version: 1.7.14** (2026-11-28)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.14 — 2026-11-28
+
+### Fixed
+- Made the homepage appearance sliders visible in action: OPACIDADE now scales a stronger background pattern, ESCALA scales the dot and line sizes as well as the spacing, and a small live pattern swatch next to the sliders reflects every change. Fixes issue #18.
 
 ---
 
