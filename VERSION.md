@@ -1,12 +1,19 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.14** (2026-11-28)
+**Current version: 1.7.15** (2026-11-28)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.15 — 2026-11-28
+
+### Changed
+- The November 2026 issue of General Bots Magazine is now numbered **Nº 02** (was #41) in the cover caption, eyebrow, thumbnail labels, online reader and all ten locale catalogs. The refreshed cover image was rendered from the v10 PDF, replacing the old "#41" artwork.
 
 ---
 
