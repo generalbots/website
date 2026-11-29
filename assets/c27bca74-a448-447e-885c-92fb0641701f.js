@@ -23,7 +23,7 @@ void main(){vec2 uv=gl_FragCoord.xy/u_resolution.xy;float aspect=u_resolution.x/
  float wm=smoothstep(0.002,0.026,wa)*(1.0-smoothstep(maxL*0.9,maxL,wa));
  float inc=(exp(-abs(wx)*790.0)+exp(-abs(wx)*88.0)*0.42)*wm*smoothstep(0.02,0.14,distance(p,prism))*u_intensity;
  color+=vec3(0.78,0.82,1.0)*inc;alpha+=inc*0.9;
- float width=0.008+along*0.205*u_spread;float bm=smoothstep(0.004,0.036,along)*(1.0-smoothstep(maxL*0.88,maxL,along));
+ float width=0.008+max(along,0.0)*0.205*u_spread;float bm=smoothstep(0.004,0.036,along)*(1.0-smoothstep(maxL*0.88,maxL,along));
  float feather=max(0.003,width*0.16);float em=1.0-smoothstep(width-feather,width,abs(across));float band=across/max(width,0.001)*0.5+0.5;float na=across/max(width,0.001);
  vec3 sc=spectrum(band);float luma=dot(sc,vec3(0.2126,0.7152,0.0722));float mid=1.0-abs(luma*2.0-1.0);
  float gr=grainF(gl_FragCoord.xy/max(u_dpr,1.0),u_time);float emu=max(0.92,1.0+gr*mix(0.035,0.06,mid));
