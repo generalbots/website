@@ -1,12 +1,19 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.17** (2026-11-30)
+**Current version: 1.7.18** (2026-11-30)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.18 — 2026-11-30
+
+### Changed
+- Renamed the November magazine PDF to `general-bots-magazine-2026-11-02.pdf`, matching the first edition's `general-bots-magazine-2026-10-01.pdf` naming standard. Updated the download link and online viewer to the new path.
 
 ---
 
