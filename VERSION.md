@@ -1,12 +1,19 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.16** (2026-11-30)
+**Current version: 1.7.17** (2026-11-30)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.17 — 2026-11-30
+
+### Changed
+- Added a discreet link to the community forum at `https://forum.generalbots.org/` in the site-wide footer, alongside the Standard edition link, translated in all ten locales.
 
 ---
 
