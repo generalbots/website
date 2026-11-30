@@ -1,0 +1,7 @@
+{
+  "schema": "generalbots-advisories/1",
+  "updated": "2026-11-30",
+  "source": "https://generalbots.org/security/advisories.json",
+  "description": "Canonical advisory index for General Bots. Empty until the first advisory is published.",
+  "advisories": []
+}

@@ -1,0 +1,28 @@
+{
+  "document": {
+    "category": "csaf_provider",
+    "csaf_version": "2.0",
+    "publisher": {
+      "category": "vendor",
+      "name": "General Bots",
+      "namespace": "https://generalbots.org/"
+    },
+    "title": "General Bots CSAF provider metadata",
+    "tracking": {
+      "current_release_date": "2026-11-30T00:00:00Z",
+      "id": "gb-csaf-provider-metadata",
+      "initial_release_date": "2026-11-30T00:00:00Z",
+      "revision_history": [
+        {
+          "date": "2026-11-30T00:00:00Z",
+          "number": "1",
+          "summary": "Initial CSAF provider metadata"
+        }
+      ],
+      "status": "final",
+      "version": "1"
+    }
+  },
+  "advisory_index": "https://generalbots.org/security/csaf/index.json",
+  "public_openpgp_keys": []
+}

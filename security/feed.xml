@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>General Bots security advisories</title>
+  <id>https://generalbots.org/security/</id>
+  <link href="https://generalbots.org/security/" rel="alternate"/>
+  <link href="https://generalbots.org/security/feed.xml" rel="self"/>
+  <updated>2026-11-30T00:00:00Z</updated>
+  <author><name>General Bots</name></author>
+  <subtitle>Canonical feed generated from https://generalbots.org/security/advisories.json</subtitle>
+</feed>

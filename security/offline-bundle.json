@@ -1,0 +1,7 @@
+{
+  "schema": "generalbots-security-bundle/1",
+  "generated": "2026-11-30",
+  "source": "https://generalbots.org/security/advisories.json",
+  "note": "Single-file offline copy of the canonical advisory index, for isolated networks.",
+  "advisories": []
+}
