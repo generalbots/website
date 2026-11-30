@@ -7951,6 +7951,7 @@
   "security.faq2_q": "¿Cómo verifico un aviso?",
   "security.faq_title": "Preguntas frecuentes",
   "security.headline": "Boletín de Seguridad.",
+  "security.home_link": "Ver boletín",
   "security.no_bounty": "Sin programa de recompensas",
   "security.no_bounty_desc": "Presupuesto de recompensas: 0. Solo ofrecemos reconocimiento público en el salón de la fama y en los avisos.",
   "security.report_desc": "Envíe un informe privado antes de divulgarlo públicamente. Incluya versiones afectadas, pasos de reproducción e impacto.",

@@ -7951,6 +7951,7 @@
   "security.faq2_q": "Wie prüfe ich einen Hinweis?",
   "security.faq_title": "Häufige Fragen",
   "security.headline": "Sicherheitsbulletin.",
+  "security.home_link": "Bulletin ansehen",
   "security.no_bounty": "Kein Bug-Bounty-Programm",
   "security.no_bounty_desc": "Belohnungsbudget: 0. Wir bieten ausschließlich öffentliche Anerkennung in der Hall of Fame und in den Hinweisen.",
   "security.report_desc": "Senden Sie einen vertraulichen Bericht vor einer öffentlichen Offenlegung. Bitte betroffene Versionen, Reproduktionsschritte und Auswirkungen angeben.",

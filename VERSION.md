@@ -1,12 +1,19 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.20** (2026-11-30)
+**Current version: 1.7.21** (2026-11-30)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.21 — 2026-11-30
+
+### Added
+- Prominent security bulletin block in the homepage download section. It reads `security/advisories.json` at runtime and shows the newest advisory, or the translated "no active advisories" state; `security.home_link` was added to all ten locales.
 
 ---
 

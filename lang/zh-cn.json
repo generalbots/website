@@ -7951,6 +7951,7 @@
   "security.faq2_q": "如何验证公告？",
   "security.faq_title": "常见问题",
   "security.headline": "安全公告",
+  "security.home_link": "查看安全公告",
   "security.no_bounty": "没有漏洞赏金计划",
   "security.no_bounty_desc": "奖励预算：0。仅提供名人堂和公告中的公开致谢。",
   "security.report_desc": "公开披露前请先私下报告。请附上受影响版本、复现步骤和影响。",

@@ -7951,6 +7951,7 @@
   "security.faq2_q": "Comment vérifier un avis ?",
   "security.faq_title": "Questions fréquentes",
   "security.headline": "Bulletin de sécurité.",
+  "security.home_link": "Voir le bulletin",
   "security.no_bounty": "Aucun programme de primes",
   "security.no_bounty_desc": "Budget de récompenses : 0. Nous offrons uniquement une reconnaissance publique dans le hall of fame et les avis.",
   "security.report_desc": "Envoyez un signalement privé avant toute divulgation publique. Indiquez les versions concernées, les étapes de reproduction et l'impact.",

@@ -7951,6 +7951,7 @@
   "security.faq2_q": "Come posso verificare un avviso?",
   "security.faq_title": "Domande frequenti",
   "security.headline": "Bollettino sulla sicurezza.",
+  "security.home_link": "Vedi il bollettino",
   "security.no_bounty": "Nessun programma di ricompensa dei bug",
   "security.no_bounty_desc": "Budget della ricompensa: 0. Offriamo solo credito pubblico: nella Hall of Fame e nei crediti di consulenza.",
   "security.report_desc": "Invia una segnalazione privata prima di rivelarla pubblicamente. Includere le versioni interessate, i passaggi di riproduzione e l'impatto.",

@@ -36,11 +36,16 @@ então os demais formatos são espelhos editados à mão a partir dela.
      "affected": ["< 1.7.19"],
      "fixed": "1.7.20",
      "summary": "O que acontece e qual é o impacto.",
+     "titleKey": "security.advisory.gbsa20260001.title",
      "references": []
    }
    ```
 
-   Atualize também o campo `updated`.
+   Atualize também o campo `updated`. O `titleKey` é opcional: se existir nos
+   arquivos `lang/*.json`, a homepage mostra o título traduzido; se não existir,
+   usa o texto de `title`. O bloco de destaque da homepage lê este JSON
+   automaticamente e mostra o aviso com a maior data — não é preciso editar
+   `index.html` para publicar um aviso.
 5. **Espelhar o aviso** nos formatos publicados:
    - `security/csaf/index.json` (e um arquivo `security/csaf/AAAA/GBSA-AAAA-NNNN.json`);
    - `security/osv/index.json` (e `security/osv/GBSA-AAAA-NNNN.json`);

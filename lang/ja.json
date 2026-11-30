@@ -7951,6 +7951,7 @@
   "security.faq2_q": "勧告の正当性をどう確認しますか？",
   "security.faq_title": "よくある質問",
   "security.headline": "セキュリティ情報",
+  "security.home_link": "セキュリティ情報を見る",
   "security.no_bounty": "バグバウンティ制度はありません",
   "security.no_bounty_desc": "報酬予算：0。有功者一覧と勧告へのクレジット記載のみ行います。",
   "security.report_desc": "公開前に非公開で報告してください。影響するバージョン、再現手順、影響範囲を記載してください。",

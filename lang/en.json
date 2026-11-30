@@ -7951,6 +7951,7 @@
   "security.faq2_q": "How do I verify an advisory?",
   "security.faq_title": "Frequently asked questions",
   "security.headline": "Security Bulletin.",
+  "security.home_link": "View bulletin",
   "security.no_bounty": "No bug bounty program",
   "security.no_bounty_desc": "Reward budget: 0. We offer public credit only — in the hall of fame and in advisory credits.",
   "security.report_desc": "Send a private report before disclosing publicly. Include affected versions, reproduction steps and impact.",

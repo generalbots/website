@@ -1203,6 +1203,11 @@ footer nav a::after{content:"";position:absolute;inset:50% 0 auto;height:40px;tr
 <h2 data-i18n="gb.download.heading" style="margin:0;font-size:clamp(30px,3.6vw,44px);line-height:1.08;font-weight:600;letter-spacing:-0.04em;text-wrap:balance">General Bots Lite: disponível para Windows.</h2>
 <p data-i18n="gb.download.lead" style="margin:0;font-size:16px;color:var(--gb-a1a1a1);max-width:560px;text-wrap:pretty">Grátis e de código aberto. Baixe o instalador para Windows 10 e 11 (64 bits). Versões para macOS e Linux em breve.</p>
 <a href="/code-signing/" style="align-self:flex-start;display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--gb-ededed);text-decoration:none;border-bottom:1px solid #3a3a3a;padding-bottom:3px" style-hover="border-color:var(--gb-ededed)"><span data-i18n="code-signing.download_link">Política de assinatura de código</span><span aria-hidden="true" style="font-family:'Geist Mono',ui-monospace,monospace;font-size:11px">→</span></a>
+<div data-gb-security="1" style="margin-top:2px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 14px;border:1px solid var(--gb-262626);border-radius:6px;background:var(--gb-0a0a0a);max-width:560px;box-sizing:border-box">
+<svg aria-hidden="true" height="16" viewBox="0 0 24 24" style="flex:none;fill:none;stroke:{{ secColor }};stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round" width="16"><path sc-camel-d="{{ secIcon }}"></path></svg>
+<div style="flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:2px"><span style="font-family:'Geist Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.06em;font-weight:600;color:var(--gb-8a8a8a)">{{ secHeadline }}</span><span style="font-size:13.5px;font-weight:600;color:var(--gb-ededed);overflow-wrap:anywhere">{{ secStatus }}</span><span style="font-family:'Geist Mono',ui-monospace,monospace;font-size:11px;color:var(--gb-8a8a8a);overflow-wrap:anywhere">{{ secDetail }}</span></div>
+<a href="/security/" style="flex:none;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--gb-ededed);text-decoration:none;border-bottom:1px solid #3a3a3a;padding-bottom:3px" style-hover="border-color:var(--gb-ededed)"><span>{{ secLink }}</span><span aria-hidden="true" style="font-family:'Geist Mono',ui-monospace,monospace;font-size:11px">→</span></a>
+</div>
 </div>
 <div data-mpx="" style="padding:0 32px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px">
 <sc-for as="p" hint-placeholder-count="3" list="{{ platforms }}">
@@ -1390,6 +1395,15 @@ class Component extends DCLogic {
     this.onK = e => { if (this.handleLanguageKeys(e)) return; if (e.key === "Escape" && this.state.navOpen) { this.setState({ navOpen: false }); document.querySelector("[data-mobile-menu]")?.focus(); } if (e.key === "Escape" && this.state.dlOpen) this.setState({ dlOpen: false }); if (e.key === "Escape" && this.state.logOpen) this.setLog(false); if ((e.key === "Enter" || e.key === " ") && e.target && e.target.dataset && e.target.dataset.changelogCard) { e.preventDefault(); this.setLog(true); } };
     window.addEventListener("keydown", this.onK);
     this.simStart();
+    this.loadAdvisories = async () => {
+      try {
+        const r = await fetch('/security/advisories.json', { cache: 'no-store' });
+        if (!r.ok) return;
+        const j = await r.json();
+        this.setState({ advisories: Array.isArray(j?.advisories) ? j.advisories : [] });
+      } catch (e) { /* feed unavailable: keep the empty state */ }
+    };
+    this.loadAdvisories();
     this.onApScroll = () => { const a = document.querySelector("[data-appearance]"), o = document.getElementById("oficina"); if (!a || !o) return; const ob = o.getBoundingClientRect(), mq = document.getElementById("recursos") || document.getElementById("maquina"), end = (mq || o).getBoundingClientRect().bottom; const fx = a.getBoundingClientRect().bottom < 56 && end > 120; const full = ob.top > window.innerHeight * 0.55; if (fx !== !!this.state.apFixed || full !== (this.state.apFull !== false)) this.setState({ apFixed: fx, apFull: full }); };
     document.addEventListener("scroll", this.onApScroll, { passive: true, capture: true }); this.onApScroll();
     this.cpuT = setInterval(() => this.setState(s => { const a = (s.cpu || [28, 22, 34, 30, 26, 41, 35, 47, 39, 31, 44, 37, 29, 42, 33, 18]).slice(1), last = a[a.length - 1]; const n = Math.round(Math.min(92, Math.max(6, last + (Math.random() - 0.48) * 22 + (Math.random() < 0.12 ? 30 : 0)))); return { cpu: [...a, n] }; }), 900);
@@ -1771,6 +1785,20 @@ class Component extends DCLogic {
       return { l: "ABCDEF"[i], title, groups, count: title === "AGRADECIMENTOS" ? "" : String(n).padStart(2, "0") };
     });
   }
+  securityVals() {
+    const tr = (k, f) => window.gbTranslate?.(k, f) ?? f;
+    const all = Array.isArray(this.state.advisories) ? this.state.advisories.slice() : [];
+    all.sort((a, b) => String(b?.date || "").localeCompare(String(a?.date || "")));
+    const ad = all[0];
+    return {
+      secHeadline: tr("security.headline", "Boletim de Segurança."),
+      secStatus: ad ? tr(ad.titleKey || "", ad.title || "") : tr("security.status_title", "Nenhum aviso ativo"),
+      secDetail: ad ? [ad.date, ad.severity ? String(ad.severity).toUpperCase() : ""].filter(Boolean).join(" · ") : tr("security.status_desc", "Nenhum aviso foi publicado ainda. Esta página é a fonte oficial quando um for emitido."),
+      secLink: tr("security.home_link", "Ver boletim"),
+      secIcon: ad ? "M12 9v4M12 17h.01M10.3 3.9 2.6 18a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z" : "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z",
+      secColor: ad ? "#f5b83d" : "#4ade80"
+    };
+  }
   renderVals() {
     const P = this.props, wide = this.state.w >= 1000;
     const A = (id, p) => (window.__resources && window.__resources[id]) || p;
@@ -1796,6 +1824,7 @@ class Component extends DCLogic {
     });
     return {
       ...hero,
+      ...this.securityVals(),
       ...this.simVals(),
       ...this.apVals(),
       ...this.ofVals(),
