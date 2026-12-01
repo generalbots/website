@@ -1,12 +1,19 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.22** (2026-12-01)
+**Current version: 1.7.23** (2026-12-01)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.23 — 2026-12-01
+
+### Changed
+- Moved the GitHub clone entry point from the download section to a top-right header badge ("Clone me") linking to the repository, plus the same link inside the mobile menu. The download section no longer carries clone instructions. The copy button and its locales were removed; `gb.clone.label` now uses the short badge wording in all ten locales.
 
 ---
 
