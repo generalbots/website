@@ -1,12 +1,28 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.24** (2026-12-02)
+**Current version: 1.7.25** (2026-12-02)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.25 — 2026-12-02
+
+### Added
+- Every magazine issue now ships a PDF in all ten supported languages: `general-bots-magazine-<issue>-pt|en|es|fr|de|ja|zh-cn|it|ko|ru.pdf`. The translated editions keep the original layout, artwork and pagination; only the text is replaced.
+
+### Changed
+- The magazine download follows the site language: `/magazine/` rewrites both download buttons when the language selector or a locale URL changes, so a reader on `/es` gets the Spanish PDF.
+- The online reader has a language picker (`magazine.pdf_language`, added to all ten locale catalogs); it defaults to the current UI language, and `?pdflang=` keeps an explicit choice.
+- PDF files renamed to the issue-and-language scheme: `general-bots-magazine-2026-10-black-white-issue-1-<lang>.pdf` and `general-bots-magazine-2026-11-horse-issue-2-<lang>.pdf`.
+
+### Fixed
+- The magazine viewer no longer stays hidden on mobile: `viewer.html` now loads `js/i18n.js`, which clears `data-i18n-loading` after the catalog is applied.
+- Long translated titles no longer overflow the reader header (`text-wrap:balance`, width cap).
 
 ---
 

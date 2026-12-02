@@ -4664,7 +4664,7 @@
   "auto.b8393580c05b": "所有操作都在虚拟机内部进行。代理程序只能访问您允许的资源，并且每个操作都需要经过权限卡。",
   "auto.b8478f15fdbb": "在双胞胎偏好映射中定义故障特征——振动模式、温度阈值、功耗异常。",
   "auto.b8594c0cb269": "电子邮件集成",
-  "auto.b884bc353319": "下载PDF · 2.4 MB ↓",
+  "auto.b884bc353319": "下载 PDF ↓",
   "auto.b8e0b1183309": "智力",
   "auto.b8eeb74fbf80": "贵组织的流程已经定义完毕——现在让它们智能化吧。General Bots 为您提供各种工具，可以将任何注册、登记或数据收集流程转变为自主运行的 AI 工具。",
   "auto.b8fc51cd2433": "管理跨多次交互的对话上下文和记忆",
@@ -4863,7 +4863,7 @@
   "auto.d8220d9812a4": "为什么这件事现在很重要",
   "auto.d8341b8c7492": "例如：一个 BASIC 脚本可以读取客户记录的 CSV 文件，根据数据库验证每个条目，使用模板生成个性化 Word 文档，并通过电子邮件发送结果——所有这些都只需不到 20 行代码。",
   "auto.d83829204be6": "请联系General Bots团队。",
-  "auto.d83983b8e298": "下载PDF · 5.1 MB ↓",
+  "auto.d83983b8e298": "下载 PDF ↓",
   "auto.d867748d4a1a": "你选择引擎。",
   "auto.d883ff347d48": "BASIC 在教育领域的力量",
   "auto.d89ea9996689": "关于巴西通用数据保护法 (LGPD) 的研究",
@@ -8125,5 +8125,14 @@
   "gb.appearance.pattern.grid": "网格",
   "gb.appearance.pattern.blueprint": "蓝图",
   "gb.appearance.pattern.fabric": "织纹",
-  "gb.appearance.pattern.mosaic": "马赛克"
+  "gb.appearance.pattern.mosaic": "马赛克",
+  "magazine.pdf_language": "PDF 语言",
+  "magazine.open_pdf": "打开 PDF",
+  "magazine.mobile_hint": "内置阅读器并非在所有移动浏览器中都能打开。请打开 PDF 或下载文件。",
+  "magazine.issue1.title": "第01期 — 2026年10月 · Preto & Branco Véio",
+  "magazine.issue1.eyebrow": "// 第01期 · 2026年10月 · 创刊号",
+  "magazine.issue1.sub": "主权、不可见与零成本 — 《General Bots 杂志》创刊号。",
+  "magazine.issue2.title": "第02期 — 2026年11月 · General Bots 之马",
+  "magazine.issue2.eyebrow": "// 第02期 · 2026年11月",
+  "magazine.issue2.sub": "关于自由软件、自有基础设施与零成本 — 以及运行在你机器上的 AI OS。"
 }

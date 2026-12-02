@@ -4664,7 +4664,7 @@
   "auto.b8393580c05b": "모든 일은 가상 머신 내부에서 발생합니다. 에이전트는 허용된 항목에만 액세스하며 각 작업은 권한 카드를 거칩니다.",
   "auto.b8478f15fdbb": "진동 패턴, 온도 임계값, 전력 소비 이상 등 트윈의 기본 설정 매핑에서 오류 서명을 정의합니다.",
   "auto.b8594c0cb269": "이메일 통합",
-  "auto.b884bc353319": "PDF 다운로드 · 2.4MB ↓",
+  "auto.b884bc353319": "PDF 다운로드 ↓",
   "auto.b8e0b1183309": "지능",
   "auto.b8eeb74fbf80": "조직의 워크플로는 이미 정의되어 있습니다. 이제 이를 에이전트로 만드세요. General Bots는 모든 등록, 등록 또는 데이터 수집 프로세스를 독립된 AI 기반 도구로 전환할 수 있는 도구를 제공합니다.",
   "auto.b8fc51cd2433": "여러 상호 작용에 걸쳐 대화 컨텍스트와 메모리를 관리합니다.",
@@ -4863,7 +4863,7 @@
   "auto.d8220d9812a4": "이것이 지금 중요한 이유",
   "auto.d8341b8c7492": "예: BASIC 스크립트는 고객 기록의 CSV를 읽고, 데이터베이스에 대해 각 항목의 유효성을 검사하고, 템플릿을 사용하여 개인화된 Word 문서를 생성하고, 결과를 이메일로 보낼 수 있습니다. 이 모든 작업이 20줄 미만의 코드로 이루어집니다.",
   "auto.d83829204be6": "General Bots 팀과 대화하세요.",
-  "auto.d83983b8e298": "PDF 다운로드 · 5.1MB ↓",
+  "auto.d83983b8e298": "PDF 다운로드 ↓",
   "auto.d867748d4a1a": "엔진을 선택하셨습니다.",
   "auto.d883ff347d48": "교육에서 BASIC의 힘",
   "auto.d89ea9996689": "LGPD(브라질 일반정보보호법)에 관한 연구",
@@ -8128,5 +8128,14 @@
   "gb.appearance.pattern.grid": "격자",
   "gb.appearance.pattern.blueprint": "설계도",
   "gb.appearance.pattern.fabric": "직물",
-  "gb.appearance.pattern.mosaic": "모자이크"
+  "gb.appearance.pattern.mosaic": "모자이크",
+  "magazine.pdf_language": "PDF 언어",
+  "magazine.open_pdf": "PDF 열기",
+  "magazine.mobile_hint": "내장 리더는 일부 모바일 브라우저에서 열리지 않습니다. PDF를 열거나 파일을 다운로드하세요.",
+  "magazine.issue1.title": "제01호 — 2026년 10월 · Preto & Branco Véio",
+  "magazine.issue1.eyebrow": "// 제01호 · 2026년 10월 · 창간호",
+  "magazine.issue1.sub": "주권, 불가시성, 제로 비용 — General Bots Magazine 창간호.",
+  "magazine.issue2.title": "제02호 — 2026년 11월 · General Bots의 말",
+  "magazine.issue2.eyebrow": "// 제02호 · 2026년 11월",
+  "magazine.issue2.sub": "자유 소프트웨어, 자체 인프라, 제로 비용 — 그리고 당신의 기계에서 도는 AI OS."
 }

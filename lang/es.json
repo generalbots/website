@@ -4664,7 +4664,7 @@
   "auto.b8393580c05b": "Todo sucede dentro de la máquina virtual. El agente solo accede a lo que usted permite, y cada acción pasa por una tarjeta de permiso.",
   "auto.b8478f15fdbb": "Defina las firmas de falla en el mapeo de preferencias del gemelo: patrones de vibración, umbrales de temperatura, anomalías en el consumo de energía.",
   "auto.b8594c0cb269": "Integración de correo electrónico",
-  "auto.b884bc353319": "Descargar PDF · 2,4 MB ↓",
+  "auto.b884bc353319": "Descargar PDF ↓",
   "auto.b8e0b1183309": "Inteligencia ",
   "auto.b8eeb74fbf80": "Los flujos de trabajo de su organización ya están definidos. Ahora, conviértalos en agentivos. General Bots le ofrece las herramientas necesarias para convertir cualquier proceso de inscripción, registro o recopilación de datos en una herramienta autónoma basada en IA.",
   "auto.b8fc51cd2433": "Gestiona el contexto conversacional y la memoria en múltiples interacciones",
@@ -4863,7 +4863,7 @@
   "auto.d8220d9812a4": "Por qué esto importa ahora",
   "auto.d8341b8c7492": "Ejemplo: Un script en BASIC puede leer un archivo CSV de registros de clientes, validar cada entrada en una base de datos, generar documentos de Word personalizados utilizando plantillas y enviar los resultados por correo electrónico; todo en menos de 20 líneas de código.",
   "auto.d83829204be6": "Habla con el equipo de General Bots.",
-  "auto.d83983b8e298": "Descargar PDF · 5,1 MB ↓",
+  "auto.d83983b8e298": "Descargar PDF ↓",
   "auto.d867748d4a1a": "Tú eliges el motor.",
   "auto.d883ff347d48": "El poder del BASIC en la educación",
   "auto.d89ea9996689": "Investigación sobre la LGPD (Ley General de Protección de Datos de Brasil)",
@@ -8125,5 +8125,14 @@
   "gb.appearance.pattern.grid": "Cuadrícula",
   "gb.appearance.pattern.blueprint": "Plano",
   "gb.appearance.pattern.fabric": "Tejido",
-  "gb.appearance.pattern.mosaic": "Mosaico"
+  "gb.appearance.pattern.mosaic": "Mosaico",
+  "magazine.pdf_language": "Idioma del PDF",
+  "magazine.open_pdf": "Abrir PDF",
+  "magazine.mobile_hint": "El lector integrado no se abre en todos los navegadores móviles. Abre el PDF o descarga el archivo.",
+  "magazine.issue1.title": "N.º 01 — Octubre 2026 · Preto & Branco Véio",
+  "magazine.issue1.eyebrow": "// N.º 01 · OCTUBRE 2026 · PRIMERA EDICIÓN",
+  "magazine.issue1.sub": "Soberanía, invisibilidad y coste cero — la primera edición de General Bots Magazine.",
+  "magazine.issue2.title": "N.º 02 — Noviembre 2026 · El Caballo de General Bots",
+  "magazine.issue2.eyebrow": "// EDICIÓN N.º 02 · NOVIEMBRE 2026",
+  "magazine.issue2.sub": "Sobre software libre, infraestructura propia y coste cero — y los AI OS que corren en tu máquina."
 }

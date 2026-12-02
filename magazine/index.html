@@ -100,7 +100,7 @@ html[data-theme="light"] img,html[data-theme="light"] video,html[data-theme="lig
 <p data-i18n="auto.f09222a450fb">Sobre software livre, infraestrutura própria e custo zero — e os AI OS que rodam na sua máquina.</p>
 <div class="actions">
 <a class="btn" data-i18n="auto.0f54e815b6ce" href="/magazine/viewer.html?issue=2026-11">Ler online →</a>
-<a class="btn btn-ghost" data-i18n="auto.d83983b8e298" download="general-bots-magazine-2026-11-02.pdf" href="/magazine/general-bots-magazine-2026-11-02.pdf">Baixar PDF · 5,1 MB ↓</a>
+<a class="btn btn-ghost" data-i18n="auto.d83983b8e298" data-pdf-base="general-bots-magazine-2026-11-horse-issue-2" download="general-bots-magazine-2026-11-horse-issue-2-pt.pdf" href="/magazine/general-bots-magazine-2026-11-horse-issue-2-pt.pdf">Baixar PDF ↓</a>
 </div>
 </div>
 </article>
@@ -114,7 +114,7 @@ html[data-theme="light"] img,html[data-theme="light"] video,html[data-theme="lig
 <p data-i18n="auto.be9db797b56b">Soberania, invisibilidade e custo zero. A primeira edição da revista, com carta de abertura e apoio de arte.</p>
 <div class="actions">
 <a class="btn" data-i18n="auto.0f54e815b6ce" href="/magazine/viewer.html?issue=2026-10">Ler online →</a>
-<a class="btn btn-ghost" data-i18n="auto.b884bc353319" download="general-bots-magazine-2026-10-01.pdf" href="/magazine/general-bots-magazine-2026-10-01.pdf">Baixar PDF · 2,4 MB ↓</a>
+<a class="btn btn-ghost" data-i18n="auto.b884bc353319" data-pdf-base="general-bots-magazine-2026-10-black-white-issue-1" download="general-bots-magazine-2026-10-black-white-issue-1-pt.pdf" href="/magazine/general-bots-magazine-2026-10-black-white-issue-1-pt.pdf">Baixar PDF ↓</a>
 </div>
 </div>
 </article>
@@ -177,6 +177,37 @@ html[data-theme="light"] img,html[data-theme="light"] video,html[data-theme="lig
   },{passive:true});
   window.addEventListener('resize',function(){render();});
   render();
+})();
+</script>
+<script>
+(function(){
+  // Each issue ships a PDF per supported language. The download button follows
+  // both the site language selector and any ?lang=/locale-prefix selection.
+  var LANGS=["pt","en","es","fr","de","ja","zh-cn","it","ko","ru"];
+  function uiLang(){
+    var q=new URLSearchParams(location.search).get('lang');
+    if(LANGS.indexOf(q)>=0)return q;
+    var p=(location.pathname.split('/')[1]||'').toLowerCase();
+    if(p==='pt-br')p='pt';
+    if(LANGS.indexOf(p)>=0)return p;
+    var stored=null;try{stored=localStorage.getItem('gb-lang');}catch(e){}
+    return LANGS.indexOf(stored)>=0?stored:'pt';
+  }
+  function sync(){
+    // The header selector is authoritative once it has been initialised: it
+    // already reflects ?lang=, the locale prefix or the stored choice.
+    var sel=document.getElementById('gbLang');
+    var lang=sel&&LANGS.indexOf(sel.value)>=0?sel.value:uiLang();
+    document.querySelectorAll('[data-pdf-base]').forEach(function(link){
+      var file=link.getAttribute('data-pdf-base')+'-'+lang+'.pdf';
+      link.setAttribute('href','/magazine/'+file);
+      link.setAttribute('download',file);
+    });
+  }
+  sync();
+  window.addEventListener('gb-language',sync);
+  var sel=document.getElementById('gbLang');
+  if(sel)sel.addEventListener('change',function(){setTimeout(sync,0);});
 })();
 </script>
 <script src="/js/i18n.js?v=3"></script><script src="/js/theme.js?v=1"></script></body></html>

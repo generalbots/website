@@ -4664,7 +4664,7 @@
   "auto.b8393580c05b": "everything happens inside the virtual machine. The agent only accesses what you allow, and each action goes through a permission card.",
   "auto.b8478f15fdbb": "Define failure signatures in the twin's preference mapping — vibration patterns, temperature thresholds, power consumption anomalies.",
   "auto.b8594c0cb269": "E-mail integration",
-  "auto.b884bc353319": "Download PDF · 2.4 MB ↓",
+  "auto.b884bc353319": "Download PDF ↓",
   "auto.b8e0b1183309": "Intelligence",
   "auto.b8eeb74fbf80": "Your organization's workflows are already defined — now make them agentic. General Bots gives you the tools to turn any enrollment, registration, or data collection process into a sovereign AI-powered tool.",
   "auto.b8fc51cd2433": "Manages conversational context and memory across multiple interactions",
@@ -4863,7 +4863,7 @@
   "auto.d8220d9812a4": "Why This Matters Now",
   "auto.d8341b8c7492": "Example: A BASIC script can read a CSV of customer records, validate each entry against a database, generate personalized Word documents using templates, and email the results — all in under 20 lines of code.",
   "auto.d83829204be6": "Speak with the General Bots team.",
-  "auto.d83983b8e298": "Download PDF · 5.1 MB ↓",
+  "auto.d83983b8e298": "Download PDF ↓",
   "auto.d867748d4a1a": "You choose the engine.",
   "auto.d883ff347d48": "The Power of BASIC in Education",
   "auto.d89ea9996689": "Research on LGPD (Brazilian General Data Protection Law)",
@@ -8128,5 +8128,14 @@
   "gb.appearance.pattern.grid": "Grid",
   "gb.appearance.pattern.blueprint": "Blueprint",
   "gb.appearance.pattern.fabric": "Fabric",
-  "gb.appearance.pattern.mosaic": "Mosaic"
+  "gb.appearance.pattern.mosaic": "Mosaic",
+  "magazine.pdf_language": "PDF language",
+  "magazine.open_pdf": "Open PDF",
+  "magazine.mobile_hint": "The embedded reader does not open in every mobile browser. Open the PDF or download the file.",
+  "magazine.issue1.title": "No. 01 — October 2026 · Preto & Branco Véio",
+  "magazine.issue1.eyebrow": "// NO. 01 · OCTOBER 2026 · FIRST ISSUE",
+  "magazine.issue1.sub": "Sovereignty, invisibility and zero cost — the first issue of General Bots Magazine.",
+  "magazine.issue2.title": "No. 02 — November 2026 · The Horse of General Bots",
+  "magazine.issue2.eyebrow": "// ISSUE NO. 02 · NOVEMBER 2026",
+  "magazine.issue2.sub": "On free software, own infrastructure and zero cost — and the AI OS running on your machine."
 }

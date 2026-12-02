@@ -4664,7 +4664,7 @@
   "auto.b8393580c05b": "すべては仮想マシン内で実行されます。エージェントはユーザーが許可した範囲にのみアクセスし、すべての操作は権限カードを経由します。",
   "auto.b8478f15fdbb": "ツインのプリファレンスマッピングにおいて、故障の兆候（振動パターン、温度閾値、消費電力異常など）を定義します。",
   "auto.b8594c0cb269": "メール連携",
-  "auto.b884bc353319": "PDFをダウンロード · 2.4 MB ↓",
+  "auto.b884bc353319": "PDFをダウンロード ↓",
   "auto.b8e0b1183309": "知能",
   "auto.b8eeb74fbf80": "組織のワークフローは既に定義されています。今度はそれを自律的に実行できるようにしましょう。General Botsは、あらゆる登録、申し込み、データ収集プロセスを、自律的にAIを活用したツールに変えるためのツールを提供します。",
   "auto.b8fc51cd2433": "複数のやり取りにわたる会話の文脈と記憶を管理する",
@@ -4863,7 +4863,7 @@
   "auto.d8220d9812a4": "なぜこれが今重要なのか",
   "auto.d8341b8c7492": "例：BASICスクリプトを使えば、顧客レコードのCSVファイルを読み込み、各エントリをデータベースと照合して検証し、テンプレートを使ってパーソナライズされたWord文書を生成し、結果をメールで送信することができます。これらすべてを20行未満のコードで実現できます。",
   "auto.d83829204be6": "General Bots チームにご相談ください。",
-  "auto.d83983b8e298": "PDFをダウンロード · 5.1 MB ↓",
+  "auto.d83983b8e298": "PDFをダウンロード ↓",
   "auto.d867748d4a1a": "エンジンはあなたが選びます。",
   "auto.d883ff347d48": "教育におけるBASICの力",
   "auto.d89ea9996689": "LGPD（ブラジル一般データ保護法）に関する調査",
@@ -8125,5 +8125,14 @@
   "gb.appearance.pattern.grid": "グリッド",
   "gb.appearance.pattern.blueprint": "設計図",
   "gb.appearance.pattern.fabric": "布地",
-  "gb.appearance.pattern.mosaic": "モザイク"
+  "gb.appearance.pattern.mosaic": "モザイク",
+  "magazine.pdf_language": "PDFの言語",
+  "magazine.open_pdf": "PDFを開く",
+  "magazine.mobile_hint": "埋め込みリーダーはすべてのモバイルブラウザで開けません。PDFを開くか、ファイルをダウンロードしてください。",
+  "magazine.issue1.title": "第01号 — 2026年10月 · Preto & Branco Véio",
+  "magazine.issue1.eyebrow": "// 第01号 · 2026年10月 · 創刊号",
+  "magazine.issue1.sub": "主権・不可視性・ゼロコスト — General Bots Magazine 創刊号。",
+  "magazine.issue2.title": "第02号 — 2026年11月 · General Botsの馬",
+  "magazine.issue2.eyebrow": "// 第02号 · 2026年11月",
+  "magazine.issue2.sub": "フリーソフトウェア、自前のインフラ、ゼロコスト — そしてあなたのマシンで動くAI OSについて。"
 }
