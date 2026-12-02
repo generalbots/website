@@ -1,12 +1,28 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.23** (2026-12-01)
+**Current version: 1.7.24** (2026-12-02)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.24 — 2026-12-02
+
+### Added
+- `changelog/gblite.json`: the General Bots Lite versions shown on the homepage, newest first, each in the ten site languages (1.1.0 and 1.0.0). The entries come from `release-notes/gblite/<version>.json` in generalbots/generalbots; `.github/scripts/validate_changelog.py` checks the file.
+- Changelog dialog: one chip per version in its header. The newest version is selected whenever the dialog opens; picking another chip shows that version.
+
+### Changed
+- Homepage: the hero badge ("VERSÃO …"), the platform menu strip, the "Novidades" card, the Windows download tile, the footer label and the changelog dialog read the newest version from `changelog/gblite.json` instead of fixed 1.0.0 text, so they now show General Bots Lite 1.1.0. Card and dialog texts are taken from that file in the page's current language; the labels keep their translation keys, with the number replaced.
+- When `changelog/gblite.json` cannot be loaded, the "Novidades" card is hidden and the version labels carry no number.
+- `AGENTS.md`: the site structure lists `changelog/gblite.json`.
+
+### Fixed
+- Changelog dialog: the bold lead-in of an item is no longer glued to the text after it ("Respostas em tempo realcom…").
 
 ---
 

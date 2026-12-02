@@ -33,6 +33,10 @@ applies to everyone and every agent, including small fixes.
 - `js/i18n.js` — applies `lang/<lang>.json` to `[data-i18n]` elements; a missing key
   simply leaves the Portuguese text in place.
 - `js/theme.js` — theme toggle shared by all pages via `html[data-theme]`.
+- `changelog/gblite.json` — the General Bots Lite versions (newest first, ten languages each) behind the
+  homepage version labels, the "Novidades" card and the changelog dialog. Check it with
+  `python3 .github/scripts/validate_changelog.py`. A new version arrives as a pull request opened from
+  generalbots/generalbots when that version is published; do not edit the homepage text for it.
 - `sitemap.xml` — every public page must be listed here.
 - `.github/workflows/deploy.yml` — deploy + smoke test; add new public paths to its
   verification list.

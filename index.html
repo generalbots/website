@@ -539,7 +539,7 @@ footer nav a::after{content:"";position:absolute;inset:50% 0 auto;height:40px;tr
 <div class="gb-hero-inner" data-mpx="" style="width:100%;max-width:1200px;margin:0 auto;padding:24px;box-sizing:border-box;display:flex;align-items:center;gap:24px;flex-wrap:wrap">
 <div class="gb-hero-cards" style="flex:1 1 360px;min-width:0;max-width:{{ heroTextW }};display:flex;flex-direction:column;gap:10px;pointer-events:none"><div data-hero-card="1" style="position:relative;z-index:2;pointer-events:auto;background:linear-gradient(150deg, var(--gb-card-bright), transparent 45%, var(--gb-card-bright)), var(--gb-card-bg);-webkit-backdrop-filter:var(--gb-card-blur);backdrop-filter:var(--gb-card-blur);border:1px solid var(--gb-card-bd);border-radius:8px;box-shadow:var(--gb-card-shadow)">
 <div style="height:38px;display:flex;align-items:center;gap:10px;padding:0 14px;border-bottom:1px solid var(--gb-card-gutter);font-family:'Geist Mono',ui-monospace,monospace;font-size:10.5px;letter-spacing:.06em;font-weight:600;color:var(--gb-a1a1a1)">
-<span style="flex:none;white-space:nowrap"><span style="font-family:'Open Sans',sans-serif;font-weight:700;letter-spacing:-0.05em;margin-right:5px;color:var(--gb-8a8a8a)">//</span>GENERAL BOTS LITE</span><div style="flex:1"></div><span data-i18n="auto.e000f63cc0fb" style="flex:none;white-space:nowrap;color:var(--gb-8a8a8a)">VERSÃO 1.0.0</span>
+<span style="flex:none;white-space:nowrap"><span style="font-family:'Open Sans',sans-serif;font-weight:700;letter-spacing:-0.05em;margin-right:5px;color:var(--gb-8a8a8a)">//</span>GENERAL BOTS LITE</span><div style="flex:1"></div><span data-i18n-rendered="1" style="flex:none;white-space:nowrap;color:var(--gb-8a8a8a)">{{ verLabel }}</span>
 </div>
 <div style="display:flex">
 <div style="width:12px;flex:none;border-right:1px solid var(--gb-card-gutter)"></div>
@@ -564,7 +564,7 @@ footer nav a::after{content:"";position:absolute;inset:50% 0 auto;height:40px;tr
 <span style="flex:none;font-family:'Geist Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.06em;font-weight:600;color:{{ p.tagColor }}" data-i18n="{{ p.tagKey }}">{{ p.tag }}</span>
 </a>
 </sc-for>
-<div data-i18n="auto.f4e59893be08" style="height:32px;display:flex;align-items:center;padding:0 12px;font-family:'Geist Mono',ui-monospace,monospace;font-size:10.5px;letter-spacing:.06em;font-weight:600;color:var(--gb-737373)">VERSÃO 1.0.0 · LICENÇA MIT</div>
+<div data-i18n-rendered="1" style="height:32px;display:flex;align-items:center;padding:0 12px;font-family:'Geist Mono',ui-monospace,monospace;font-size:10.5px;letter-spacing:.06em;font-weight:600;color:var(--gb-737373)">{{ verLicLabel }}</div>
 </div>
 </sc-if>
 </div>
@@ -576,40 +576,44 @@ footer nav a::after{content:"";position:absolute;inset:50% 0 auto;height:40px;tr
 <div style="flex:1;min-width:0;height:36px;display:flex;align-items:center;gap:10px;padding:0 8px 0 20px;font-family:'Geist Mono',ui-monospace,monospace;font-size:10.5px;letter-spacing:.06em;font-weight:600;color:var(--gb-8a8a8a)"><span style="min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis"><span data-i18n="auto.a1a5cc70896b" data-mhide="">GRÁTIS · CÓDIGO ABERTO · LICENÇA MIT</span><span data-i18n="gb.hero.badge_short" data-mshowi="">GRÁTIS · LICENÇA MIT</span></span><span style="flex:none;margin-left:auto;height:22px;display:flex;align-items:center;gap:6px;padding:0 7px;border:1px solid var(--gb-card-gutter);border-radius:4px;white-space:nowrap;color:var(--gb-ededed);background:var(--gb-card-bright)"><svg height="11" sc-camel-view-box="0 0 20 14" style="display:block;flex:none;border-radius:1.5px" width="16"><rect fill="#009c3b" height="14" width="20"></rect><path d="M10 1.6 18.2 7 10 12.4 1.8 7z" fill="#ffdf00"></path><circle cx="10" cy="7" fill="#002776" r="3.1"></circle></svg><span data-i18n="auto.118d6cbfd329">FEITO NO BRASIL</span></span></div>
 </div>
 </div>
+<sc-if hint-placeholder-val="{{ false }}" value="{{ logReady }}">
 <div data-changelog-card="1" role="button" sc-camel-on-click="{{ openLog }}" style="pointer-events:auto;cursor:pointer;background:var(--gb-log-bg);-webkit-backdrop-filter:var(--gb-log-blur);backdrop-filter:var(--gb-log-blur);border:1px solid var(--gb-card-bd);border-radius:8px;box-shadow:var(--gb-log-shadow)" style-hover="border-color:var(--gb-log-hover)" tabindex="0">
 <div style="height:34px;display:flex;align-items:center;gap:10px;padding:0 8px 0 14px;border-bottom:1px solid var(--gb-card-gutter);font-family:'Geist Mono',ui-monospace,monospace;font-size:10.5px;letter-spacing:.06em;font-weight:600;color:var(--gb-a1a1a1)">
 <span style="flex:none;white-space:nowrap"><span style="font-family:'Open Sans',sans-serif;font-weight:700;letter-spacing:-0.05em;margin-right:5px;color:var(--gb-8a8a8a)">//</span><span data-i18n="auto.f5614cfef132">NOVIDADES</span></span>
-<span style="flex:none;height:20px;display:flex;align-items:center;padding:0 6px;border:1px solid var(--gb-card-gutter);border-radius:4px;color:var(--gb-ededed)">1.0.0</span>
+<span style="flex:none;height:20px;display:flex;align-items:center;padding:0 6px;border:1px solid var(--gb-card-gutter);border-radius:4px;color:var(--gb-ededed)">{{ logLatest }}</span>
 <div style="flex:1"></div>
 <span style="flex:none;display:flex;align-items:center;gap:6px;height:24px;padding:0 6px;border-radius:4px;color:var(--gb-ededed)"><span data-i18n="auto.1c497fbb3a46">CHANGELOG</span><svg height="13" sc-camel-view-box="0 0 24 24" style="display:block;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round" width="13"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></span>
 </div>
 <div style="display:flex">
 <div style="width:12px;flex:none;border-right:1px solid var(--gb-card-gutter);border-bottom-left-radius:8px"></div>
 <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:4px;padding:12px 14px 13px 20px">
-<span data-i18n="auto.4611e99d414b" style="font-size:14.5px;font-weight:600;letter-spacing:-0.2px;color:var(--gb-ededed)">Primeira versão da edição Lite</span>
-<span data-i18n="auto.1b34fec68cc1" style="font-size:13.5px;line-height:1.5;color:var(--gb-a1a1a1);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-wrap:pretty">Assistente e Drive num app de Windows que roda no seu computador. Motor local, gratuito, chaves próprias ou assinaturas; agentes que pedem permissão antes de agir.</span>
+<span data-i18n-rendered="1" style="font-size:14.5px;font-weight:600;letter-spacing:-0.2px;color:var(--gb-ededed)">{{ cardTitle }}</span>
+<span data-i18n-rendered="1" style="font-size:13.5px;line-height:1.5;color:var(--gb-a1a1a1);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-wrap:pretty">{{ cardSummary }}</span>
 </div>
 </div>
 </div>
+</sc-if>
 </div>
 </div>
 </div>
 </section>
 <sc-if hint-placeholder-val="{{ false }}" value="{{ logOpen }}">
 <div data-screen-label="Changelog" sc-camel-on-click="{{ closeLog }}" style="position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box;background:var(--gb-d3);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)">
-<div aria-label="Changelog General Bots Lite 1.0.0" aria-modal="true" data-i18n-attr="aria-label:auto.24492609d9ca" role="dialog" sc-camel-on-click="{{ stop }}" style="width:100%;max-width:780px;max-height:min(88vh,900px);display:flex;flex-direction:column;background:var(--gb-0a0a0a);border:1px solid var(--gb-262626);border-radius:8px;box-shadow:var(--gb-d4);overflow:hidden">
+<div aria-label="{{ logAria }}" aria-modal="true" data-i18n-rendered="1" role="dialog" sc-camel-on-click="{{ stop }}" style="width:100%;max-width:780px;max-height:min(88vh,900px);display:flex;flex-direction:column;background:var(--gb-0a0a0a);border:1px solid var(--gb-262626);border-radius:8px;box-shadow:var(--gb-d4);overflow:hidden">
 <div style="height:42px;flex:none;display:flex;align-items:center;gap:10px;padding:0 8px 0 16px;border-bottom:1px solid var(--gb-1f1f1f);font-family:'Geist Mono',ui-monospace,monospace;font-size:10.5px;letter-spacing:.06em;font-weight:600;color:var(--gb-a1a1a1)">
 <span style="white-space:nowrap"><span style="font-family:'Open Sans',sans-serif;font-weight:700;letter-spacing:-0.05em;margin-right:5px;color:var(--gb-8a8a8a)">//</span><span data-i18n="auto.1c497fbb3a46">CHANGELOG</span></span>
-<span style="height:20px;display:flex;align-items:center;padding:0 6px;border:1px solid var(--gb-262626);border-radius:4px;color:var(--gb-ededed)">1.0.0</span>
+<sc-for as="v" hint-placeholder-count="1" list="{{ logVersions }}">
+<button aria-pressed="{{ v.active }}" data-log-version="{{ v.version }}" sc-camel-on-click="{{ v.pick }}" style="height:24px;display:flex;align-items:center;padding:0 8px;border:1px solid {{ v.bd }};border-radius:4px;background:{{ v.bg }};color:{{ v.fg }};font:inherit;letter-spacing:inherit;cursor:pointer">{{ v.version }}</button>
+</sc-for>
 <div style="flex:1"></div>
 <button aria-label="Fechar" data-i18n-attr="aria-label:auto.7b2006fd7af8" sc-camel-on-click="{{ closeLog }}" style="width:30px;height:30px;display:grid;place-items:center;background:transparent;border:1px solid transparent;border-radius:6px;color:var(--gb-a1a1a1);cursor:pointer;padding:0" style-hover="background:var(--gb-d5);color:var(--gb-d6);border-color:var(--gb-d7)"><svg height="15" sc-camel-view-box="0 0 24 24" style="display:block;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round" width="15"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
 </div>
-<div style="flex:1;min-height:0;overflow-y:auto">
+<div data-log-scroll="1" style="flex:1;min-height:0;overflow-y:auto">
 <div style="display:flex;border-bottom:1px solid var(--gb-1f1f1f)">
 <div style="width:12px;flex:none;border-right:1px solid var(--gb-1f1f1f)"></div>
 <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:10px;padding:22px 22px 22px 20px">
-<h2 data-i18n="auto.3b37ff38adb3" style="margin:0;font-size:clamp(24px,3vw,32px);line-height:1.1;font-weight:600;letter-spacing:-0.04em;color:var(--gb-ededed)">General Bots Lite 1.0.0: a primeira versão</h2>
-<p data-i18n="auto.08329b33f70b" style="margin:0;font-size:15px;line-height:1.6;color:var(--gb-a1a1a1);text-wrap:pretty">A primeira versão da edição Lite traz a plataforma General Bots para um app de Windows com duas coisas: um assistente e um Drive. Tudo roda no seu computador, e seus dados ficam com você.</p>
+<h2 style="margin:0;font-size:clamp(24px,3vw,32px);line-height:1.1;font-weight:600;letter-spacing:-0.04em;color:var(--gb-ededed)">{{ logHeadline }}</h2>
+<p style="margin:0;font-size:15px;line-height:1.6;color:var(--gb-a1a1a1);text-wrap:pretty">{{ logIntro }}</p>
 </div>
 </div>
 <sc-for as="sec" hint-placeholder-count="3" list="{{ logSections }}">
@@ -1348,7 +1352,7 @@ footer nav a::after{content:"";position:absolute;inset:50% 0 auto;height:40px;tr
 </div></div>
 <div style="flex:1;min-width:0;display:flex;flex-direction:column">
 <div data-mpx="" style="padding:28px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px 28px;flex-wrap:wrap;border-bottom:1px solid var(--gb-1f1f1f)">
-<div style="display:flex;align-items:center;gap:14px"><div style="display:flex;align-items:center;gap:10px"><img alt="General Bots" src="assets/65d114d2-ff3c-4d4c-bed6-4746090fb970.png" style="height:16px;width:auto;display:block;filter:var(--gb-logo-filter)"/><span data-i18n="auto.68f0f5f4a644" style="font-family:'Geist Mono',ui-monospace,monospace;font-size:10.5px;font-weight:600;color:var(--gb-8a8a8a)">LITE · 1.0.0</span></div></div>
+<div style="display:flex;align-items:center;gap:14px"><div style="display:flex;align-items:center;gap:10px"><img alt="General Bots" src="assets/65d114d2-ff3c-4d4c-bed6-4746090fb970.png" style="height:16px;width:auto;display:block;filter:var(--gb-logo-filter)"/><span data-i18n-rendered="1" style="font-family:'Geist Mono',ui-monospace,monospace;font-size:10.5px;font-weight:600;color:var(--gb-8a8a8a)">{{ verFooter }}</span></div></div>
 <nav style="display:flex;gap:20px;font-size:13px;flex-wrap:wrap"><a data-i18n="auto.be4d7d51ffae" href="https://github.com/generalbots/generalbots" rel="noopener noreferrer" style="color:var(--gb-a1a1a1)" style-hover="color:var(--gb-ffffff)" target="_blank">Código-fonte</a><a data-i18n="auto.062b9cc18f25" href="https://github.com/generalbots/generalbots/blob/main/LICENSE" rel="noopener noreferrer" style="color:var(--gb-a1a1a1)" style-hover="color:var(--gb-ffffff)" target="_blank">Licença MIT</a><a data-i18n="auto.8a09f60b05f6" href="/privacy/" style="color:var(--gb-a1a1a1)" style-hover="color:var(--gb-ffffff)">Privacidade</a><a data-i18n="auto.d1e2474b4ced" href="/magazine/" style="color:var(--gb-a1a1a1)" style-hover="color:var(--gb-ededed)">Revistas</a><a data-i18n="auto.57dbcd6391c8" href="/terms/" style="color:var(--gb-a1a1a1)" style-hover="color:var(--gb-ededed)">Termos</a><a data-i18n="auto.27a0286c70df" href="/security/" style="color:var(--gb-a1a1a1)" style-hover="color:var(--gb-ededed)">Segurança</a><a data-i18n="responsible-ai.footer_link" href="/responsible-ai/" style="color:var(--gb-a1a1a1)" style-hover="color:var(--gb-ededed)">IA responsável</a><a data-i18n="gb.footer.standard" href="https://standard.generalbots.org/" rel="noopener noreferrer" style="color:var(--gb-a1a1a1)" style-hover="color:var(--gb-ededed)" target="_blank">Standard</a><a data-i18n="gb.footer.forum" href="https://forum.generalbots.org/" rel="noopener noreferrer" style="color:var(--gb-a1a1a1)" style-hover="color:var(--gb-ededed)" target="_blank">Fórum</a></nav>
 </div>
 <div data-mpx="" style="padding:18px 32px 32px;font-size:12.5px;color:var(--gb-8a8a8a);text-wrap:pretty" data-i18n="gb.footer.credit">© General Bots · Pragmatismo. Mantis Design System © Sentient LTDA. Feito no Brasil com carinho desmedido.</div>
@@ -1408,6 +1412,15 @@ class Component extends DCLogic {
       } catch (e) { /* feed unavailable: keep the empty state */ }
     };
     this.loadAdvisories();
+    this.loadChangelog = async () => {
+      try {
+        const r = await fetch('/changelog/gblite.json', { cache: 'no-cache' });
+        if (!r.ok) return;
+        const j = await r.json();
+        if (Array.isArray(j) && j.length) this.setState({ changelog: j });
+      } catch (e) { /* data unavailable: the card and the labels stay empty */ }
+    };
+    this.loadChangelog();
     this.onApScroll = () => { const a = document.querySelector("[data-appearance]"), o = document.getElementById("oficina"); if (!a || !o) return; const ob = o.getBoundingClientRect(), mq = document.getElementById("recursos") || document.getElementById("maquina"), end = (mq || o).getBoundingClientRect().bottom; const fx = a.getBoundingClientRect().bottom < 56 && end > 120; const full = ob.top > window.innerHeight * 0.55; if (fx !== !!this.state.apFixed || full !== (this.state.apFull !== false)) this.setState({ apFixed: fx, apFull: full }); };
     document.addEventListener("scroll", this.onApScroll, { passive: true, capture: true }); this.onApScroll();
     this.cpuT = setInterval(() => this.setState(s => { const a = (s.cpu || [28, 22, 34, 30, 26, 41, 35, 47, 39, 31, 44, 37, 29, 42, 33, 18]).slice(1), last = a[a.length - 1]; const n = Math.round(Math.min(92, Math.max(6, last + (Math.random() - 0.48) * 22 + (Math.random() < 0.12 ? 30 : 0)))); return { cpu: [...a, n] }; }), 900);
@@ -1739,55 +1752,43 @@ class Component extends DCLogic {
       patImg: P[pi][1], patSize: P[pi][2]
     };
   }
-  setLog(v) { this.setState({ logOpen: v }); document.body.style.overflow = v ? "hidden" : ""; }
-  changelog() {
-    const it = a => a.map(x => Array.isArray(x) ? { b: x[0] + " ", t: x[1] } : { b: "", t: x });
-    const g = (sub, items) => ({ sub, hasSub: !!sub, items: it(items) });
-    const S = [
-      ["DESTAQUES", [g("", [
-        ["Um app, uma janela.", "Chat, Drive e Configurações juntos num aplicativo para Windows. Instale e use, sem servidor para cuidar."],
-        ["Você escolhe o motor.", "Um modelo local na sua placa de vídeo, um modelo gratuito, suas próprias chaves de API ou sua assinatura do Claude Code, Codex ou Antigravity, tudo no mesmo menu."],
-        ["Agentes que pedem antes.", "Toda ação de um agente aparece num cartão de permissão antes de acontecer."],
-        ["Privado por padrão.", "Tudo roda só no seu computador, suas senhas ficam protegidas pela sua conta do Windows e não há rastreamento de uso."]])]],
-      ["NOVIDADES", [
-        g("ASSISTENTE", [
-          ["Respostas em tempo real", "com o raciocínio do modelo visível, código destacado e fórmulas matemáticas. Copie, edite a última mensagem e avalie cada resposta."],
-          ["Pesquisa na web", "em qualquer motor, com as fontes logo abaixo da resposta."],
-          ["Anexos sem esforço:", "arraste qualquer arquivo para a janela. Imagens e PDFs de até 50 MB são lidos pelo modelo, inclusive textos em fotos e documentos escaneados."],
-          ["Memória entre conversas,", "separada para cada pessoa, e uma página de Persona para você dizer como o assistente deve agir."],
-          ["Exporte conversas", "em Markdown ou PDF."],
-          ["Avisos claros", "quando um modelo recusa um pedido ou o plano acaba, com o próximo passo indicado."]]),
-        g("MOTORES", [
-          ["Modelos locais com um clique.", "O app reconhece sua placa de vídeo, mostra quais modelos cabem na sua máquina e troca de modelo sem reiniciar. Catálogo com Qwen3.5-9B, DeepSeek-R1 7B e GLM-4-9B."],
-          ["Um modelo gratuito de fábrica,", "escolhido pelo tempo de resposta e substituído automaticamente se deixar de funcionar."],
-          ["Suas contas de IA:", "Anthropic, Google, Z.ai e compatíveis com OpenAI. As chaves ficam protegidas e aparecem mascaradas."],
-          ["Sua assinatura funciona aqui.", "Claude Code, Codex e Antigravity rodam num ambiente isolado só seu, com login direto nas Configurações."],
-          ["Página de Limites", "com o uso real de cada motor e provedor."]]),
-        g("DRIVE", [
-          ["Seus arquivos dentro do app,", "organizados em Meus arquivos, Anexos e Arquivos das conversas."],
-          ["Use qualquer arquivo numa conversa", "com um clique. O que o assistente gera fica salvo na pasta da conversa."]]),
-        g("PRIMEIROS PASSOS", [
-          ["Instalação guiada", "que verifica seu computador, ajuda a escolher o motor e prepara tudo."],
-          ["Uma senha de administrador,", "com troca e recuperação local."],
-          ["Do seu jeito:", "tema claro e escuro, cor de destaque, tamanho do texto, zoom e fundos para o chat."],
-          ["Português e inglês", "em todo o app, com navegação completa pelo teclado."]])]],
-      ["POR BAIXO DO CAPÔ", [g("", [
-        ["Começa mais rápido:", "a primeira abertura caiu de 90–113 s para cerca de 40–50 s, e os agentes respondem mais cedo."],
-        ["Cofre de senhas aberto:", "trocamos o HashiCorp Vault pelo OpenBao 2.7.3, de código aberto. Instalações existentes migram sozinhas, com volta automática se algo falhar."],
-        ["Tudo fica no seu computador:", "cada serviço atende apenas o próprio computador, as senhas ficam seladas pelo Windows e tudo é encerrado quando você fecha a janela."],
-        ["Instaladores verificáveis", "(NSIS e MSI) que funcionam offline, com lista de componentes (SBOM), somas SHA-256 e canal de atualização próprio."]])]],
-      ["LIMITAÇÕES CONHECIDAS", [g("", [
-        "O instalador ainda não tem assinatura digital, então o Windows pode exibir um aviso na instalação.",
-        "A primeira execução baixa cerca de 737 MB de componentes.",
-        "O serviço de identidade (Zitadel) ainda aceita conexões de toda a rede local. Vamos restringir na próxima versão.",
-        "Ainda não há política de segurança de conteúdo (CSP) definida.",
-        "Dois componentes serão substituídos: o Redis para Windows, de 2016, e o MinIO (armazenamento do Drive), que tem licença AGPL e foi arquivado."])]],
-      ["AGRADECIMENTOS", [g("", ["rodrigorodriguez, thipatriota, jramos-br, ChristopherCastilho, danielolima96, ZuilhoSe e todas as pessoas que colaboram com GeneralBots/generalbots."])]]
-    ];
-    return S.map(([title, groups], i) => {
+  setLog(v) { this.setState(v ? { logOpen: true, logVersion: null } : { logOpen: false }); document.body.style.overflow = v ? "hidden" : ""; }
+  /* Lite versions come from /changelog/gblite.json (newest first, ten languages
+     each): the labels and the card show the newest, the dialog any of them. */
+  logVals() {
+    const tr = (k, f) => window.gbTranslate?.(k, f) ?? f;
+    const code = (document.documentElement.lang || "pt").toLowerCase();
+    const lang = code === "pt-br" ? "pt" : code;
+    const T = o => (o && (o[lang] || o.pt)) || "";
+    const all = Array.isArray(this.state.changelog) ? this.state.changelog : [];
+    const latest = all[0];
+    const cur = all.find(e => e.version === this.state.logVersion) || latest;
+    const numbered = (text, version) => version ? text.split("1.0.0").join(version) : "";
+    const licence = tr("auto.f4e59893be08", "VERSÃO 1.0.0 · LICENÇA MIT");
+    const sections = !cur ? [] : cur.sections.map((sec, i) => {
+      const groups = sec.groups.map(g => ({ sub: T(g.title), hasSub: !!g.title, items: g.items.map(x => ({ b: x.b ? T(x.b) + " " : "", t: T(x.t) })) }));
       const n = groups.reduce((a, x) => a + x.items.length, 0);
-      return { l: "ABCDEF"[i], title, groups, count: title === "AGRADECIMENTOS" ? "" : String(n).padStart(2, "0") };
+      return { l: "ABCDEFGHIJKL"[i] || "", title: T(sec.title), groups, count: sec.counted === false ? "" : String(n).padStart(2, "0") };
     });
+    return {
+      logReady: !!latest,
+      logLatest: latest ? latest.version : "",
+      verLabel: numbered(tr("auto.e000f63cc0fb", "VERSÃO 1.0.0"), latest?.version),
+      verLicLabel: latest ? numbered(licence, latest.version) : licence.split("·").pop().trim(),
+      verFooter: (f => latest ? numbered(f, latest.version) : f.split("·")[0].trim())(tr("auto.68f0f5f4a644", "LITE · 1.0.0")),
+      cardTitle: T(latest?.title), cardSummary: T(latest?.summary),
+      logAria: numbered(tr("auto.24492609d9ca", "Changelog General Bots Lite 1.0.0"), cur?.version),
+      logHeadline: T(cur?.headline), logIntro: T(cur?.intro),
+      logVersions: all.map(e => {
+        const on = !!cur && e.version === cur.version;
+        return {
+          version: e.version, active: on,
+          bg: on ? "var(--gb-ededed)" : "transparent", fg: on ? "var(--gb-0a0a0a)" : "var(--gb-a1a1a1)", bd: on ? "var(--gb-ededed)" : "var(--gb-262626)",
+          pick: () => { this.setState({ logVersion: e.version }); const box = document.querySelector("[data-log-scroll]"); if (box) box.scrollTop = 0; }
+        };
+      }),
+      logSections: sections
+    };
   }
   securityVals() {
     const tr = (k, f) => window.gbTranslate?.(k, f) ?? f;
@@ -1833,6 +1834,7 @@ class Component extends DCLogic {
       btnBg: main ? "var(--gb-ffffff)" : "transparent", btnColor: main ? "var(--gb-0a0a0a)" : "var(--gb-ededed)", btnBd: main ? "var(--gb-ffffff)" : "var(--gb-333)",
       bg: main ? "var(--gb-0a0a0a)" : "var(--gb-000)", menuBg: main ? "var(--gb-111111)" : "transparent", href: main ? GB_LITE_MSI : "#download", cursor: main ? "pointer" : "default"
     });
+    const log = this.logVals();
     return {
       ...hero,
       ...this.securityVals(),
@@ -1853,14 +1855,14 @@ class Component extends DCLogic {
       heroTheme: this.siteLight() ? "light" : "dark", navOpen: !!this.state.navOpen, toggleNav: () => this.setState(s => ({ navOpen: !s.navOpen })), closeNav: () => this.setState({ navOpen: false }), navIcon: this.state.navOpen ? "M6 6l12 12M18 6 6 18" : "M4 7h16M4 12h16M4 17h16",
       dlOpen: !!this.state.dlOpen, dlChevron: this.state.dlOpen ? "rotate(180deg)" : "none",
       toggleDl: () => this.setState(s => ({ dlOpen: !s.dlOpen })), closeDl: () => this.setState({ dlOpen: false }),
-      logSections: this._log || (this._log = this.changelog()),
+      ...log,
       openLog: () => this.setLog(true),
       closeLog: () => this.setLog(false),
       stop: e => e.stopPropagation(),
       intensity: P.intensity ?? 1, texture: P.texture ?? 0.8, twin: (P.twin ?? true) ? "1" : "0", spread: P.spread ?? 1.8, speed: P.speed ?? 1,
       engines, msiUrl: GB_LITE_MSI,
       platforms: [
-        plat("Windows", "Windows 10 e 11 · 64 bits", "M3 5.5 10 4.5v7H3zM11 4.4 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z", true, "VERSÃO 1.0.0"),
+        plat("Windows", "Windows 10 e 11 · 64 bits", "M3 5.5 10 4.5v7H3zM11 4.4 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z", true, log.verLabel),
         plat("macOS", "Apple Silicon e Intel", "M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06ZM10 2c1 .5 2 2 2 5", false, "EM DESENVOLVIMENTO"),
         plat("Linux", ".deb e AppImage", "M4 17l6-6-6-6M12 19h8", false, "EM DESENVOLVIMENTO")
       ].map((p, i) => ({ ...p, dly: (50 + i * 45) + "ms" })),
