@@ -1,12 +1,19 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.27** (2026-12-03)
+**Current version: 1.7.28** (2026-12-03)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.28 — 2026-12-03
+
+### Changed
+- Removed "Lite" from the homepage SEO title, OG/Twitter title and structured-data site name, and from the same title keys in all ten locales; the homepage body still presents the General Bots Lite edition. Page descriptions keep "General Bots Lite" because they describe that edition.
 
 ---
 
