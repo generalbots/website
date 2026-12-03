@@ -1,12 +1,20 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.29** (2026-12-03)
+**Current version: 1.7.30** (2026-12-03)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.30 — 2026-12-03
+
+### Fixed
+- Replaced the broken Japanese translation of the offline-storage note ("Suas conversas ficam neste computador. Funciona sem internet.") with "会話はこのコンピューターに保存されます。インターネットなしで動作します。", and fixed the corrupted Japanese strings around the same model-selection card ("このコンピューター内に保存", "キー不要ですぐに使える", "キー不要、制限は少なめ", and the local/API/subscription summary).
+- Corrected the same offline note in Spanish, French, German and Simplified Chinese, which had mixed or wrong translations.
 
 ---
 
