@@ -1,6 +1,6 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.25** (2026-12-02)
+**Current version: 1.7.26** (2026-12-03)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
@@ -9,6 +9,14 @@ Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
 
 ---
+
+## 1.7.26 — 2026-12-03
+
+### Fixed
+- Rebuilt all 18 localized magazine PDFs: the earlier editions had overlapping or ghosted text in running headers, footers and section openers, and issue 1's bitmap cover was never translated. Each paragraph is now redrawn from the source glyph boxes, keeping its size, leading, colour, tracking, justification and left/right anchors; bilingual headlines and the small gold folios in the big section numerals are restored.
+- Issue 1's cover now shows the localized masthead, kicker, credits, subtitle, manifesto strip and section list over the original artwork.
+- Text rendered with deflated Type3 font sizes now uses the measured optical size instead of 0.7 pt; micro-labels no longer collapse to unreadable text.
+- Corrected five misplaced translation fragments (one English, two Korean, one Russian) where a short pull-quote had been replaced by a paragraph.
 
 ## 1.7.25 — 2026-12-02
 
