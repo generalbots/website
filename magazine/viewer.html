@@ -38,8 +38,10 @@ html[data-pdf-embed="off"] .mobile-note{display:block}
 </style><script>try{document.documentElement.dataset.theme=localStorage.getItem('gb-theme')||'system';}catch(e){document.documentElement.dataset.theme='system';}</script>
 <style>
 html[data-theme="light"] body{filter:invert(1) hue-rotate(180deg);background:#fff!important}
-html[data-theme="light"] img,html[data-theme="light"] video,html[data-theme="light"] svg{filter:invert(1) hue-rotate(180deg)}
-@media (prefers-color-scheme:light){html[data-theme="system"] body{filter:invert(1) hue-rotate(180deg);background:#fff!important}html[data-theme="system"] img,html[data-theme="system"] video,html[data-theme="system"] svg{filter:invert(1) hue-rotate(180deg)}}
+/* The site is dark-first and inverts the whole body in light mode. Images and
+   the PDF frame must be inverted a second time so their real colours survive. */
+html[data-theme="light"] img,html[data-theme="light"] video,html[data-theme="light"] svg,html[data-theme="light"] iframe,html[data-theme="light"] embed,html[data-theme="light"] object{filter:invert(1) hue-rotate(180deg)}
+@media (prefers-color-scheme:light){html[data-theme="system"] body{filter:invert(1) hue-rotate(180deg);background:#fff!important}html[data-theme="system"] img,html[data-theme="system"] video,html[data-theme="system"] svg,html[data-theme="system"] iframe,html[data-theme="system"] embed,html[data-theme="system"] object{filter:invert(1) hue-rotate(180deg)}}
 </style></head><body><div class="wrap">
 <div class="topbar"><a class="brand" href="/"><b>&lt;GB&gt;</b> GENERAL BOTS MAGAZINE</a><a class="brand" data-i18n="auto.92439de622dd" href="/magazine/">← Todas as revistas</a></div>
 <div class="eyebrow" data-i18n="auto.2ff3083c02d4" id="eyebrow">// LEITURA ONLINE</div>

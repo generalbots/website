@@ -1,6 +1,6 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.26** (2026-12-03)
+**Current version: 1.7.27** (2026-12-03)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
@@ -9,6 +9,11 @@ Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
 
 ---
+
+## 1.7.27 — 2026-12-03
+
+### Fixed
+- The online reader no longer inverts the magazine's colours in light mode. The site's dark-first theme inverts the page body; the PDF iframe now receives the same compensating filter as images and video, so the artwork keeps its original colours.
 
 ## 1.7.26 — 2026-12-03
 
