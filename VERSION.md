@@ -1,12 +1,20 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.30** (2026-12-03)
+**Current version: 1.7.31** (2026-12-03)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.31 — 2026-12-03
+
+### Fixed
+- Rebuilt the 18 localized magazine PDFs again: running heads, table-of-contents entries, bilingual headlines and CJK paragraphs no longer overlap. Each run is fitted to its own design box (letter spacing tightens before the type shrinks), a line the box swallowed is no longer drawn twice, contents entries are anchored on their `#NN` marker, and Japanese/Chinese/Korean text wraps on CJK boundaries instead of mid-word.
+- Each issue now has a localized cover JPEG per language (`cover-2026-10-<lang>.jpg`, `cover-2026-11-<lang>.jpg`). The magazine page swaps the cover and the thumbnails together with the language selector, so the artwork matches the PDF being offered.
 
 ---
 

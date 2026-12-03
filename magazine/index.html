@@ -92,7 +92,7 @@ html[data-theme="light"] img,html[data-theme="light"] video,html[data-theme="lig
 <div aria-label="Use as setas do teclado para trocar de edição" class="track" data-i18n-attr="aria-label:auto.c4a559ef6d95" id="track" tabindex="0">
 <article aria-label="1 de 2 — novembro de 2026, em destaque" aria-roledescription="slide" class="slide slide--feature" data-i18n-attr="aria-label:auto.f88c643f5176" data-issue="2026-11" role="group">
 <a aria-label="Ler online: edição #2, novembro de 2026" class="cover-link" data-i18n-attr="aria-label:auto.f08659e0ae95" href="/magazine/viewer.html?issue=2026-11">
-<img alt="Capa da General Bots Magazine #2, novembro de 2026: O Cavalo de General Bots" class="cover" decoding="async" height="1272" loading="eager" src="/magazine/cover-2026-11.jpg" width="900"/>
+<img alt="Capa da General Bots Magazine #2, novembro de 2026: O Cavalo de General Bots" class="cover" data-cover-base="cover-2026-11" decoding="async" height="1272" loading="eager" src="/magazine/cover-2026-11.jpg" width="900"/>
 </a>
 <div class="info">
 <div class="eyebrow" data-i18n="auto.d0883f8e1051">// EDIÇÃO #2 · NOVEMBRO 2026 · EM DESTAQUE</div>
@@ -106,7 +106,7 @@ html[data-theme="light"] img,html[data-theme="light"] video,html[data-theme="lig
 </article>
 <article aria-label="2 de 2 — outubro de 2026" aria-roledescription="slide" class="slide" data-i18n-attr="aria-label:auto.96417987329a" data-issue="2026-10" role="group">
 <a aria-label="Ler online: edição Nº 01, outubro de 2026" class="cover-link" data-i18n-attr="aria-label:auto.584ecc51710e" href="/magazine/viewer.html?issue=2026-10">
-<img alt="Capa da General Bots Magazine Nº 01, outubro de 2026: Preto &amp; Branco Véio" class="cover" decoding="async" height="1273" loading="lazy" src="/magazine/cover-2026-10.jpg" width="900"/>
+<img alt="Capa da General Bots Magazine Nº 01, outubro de 2026: Preto &amp; Branco Véio" class="cover" data-cover-base="cover-2026-10" decoding="async" height="1273" loading="lazy" src="/magazine/cover-2026-10.jpg" width="900"/>
 </a>
 <div class="info">
 <div class="eyebrow" data-i18n="auto.5f20819e0f57">// Nº 01 · OUTUBRO 2026 · PRIMEIRA EDIÇÃO</div>
@@ -125,8 +125,8 @@ html[data-theme="light"] img,html[data-theme="light"] video,html[data-theme="lig
 <span aria-live="polite" class="count" id="count">1 / 2</span>
 </div>
 <div aria-label="Escolher edição" class="thumbs" data-i18n-attr="aria-label:auto.6684a8bcbc21" id="thumbs">
-<button aria-current="true" aria-label="Mostrar edição #2, novembro de 2026, em destaque" class="thumb" data-i18n-attr="aria-label:auto.6634f3070c09" type="button"><img alt="" height="74" loading="lazy" src="/magazine/cover-2026-11.jpg" width="52"/></button>
-<button aria-current="false" aria-label="Mostrar edição Nº 01, outubro de 2026" class="thumb" data-i18n-attr="aria-label:auto.df7628620f93" type="button"><img alt="" height="74" loading="lazy" src="/magazine/cover-2026-10.jpg" width="52"/></button>
+<button aria-current="true" aria-label="Mostrar edição #2, novembro de 2026, em destaque" class="thumb" data-i18n-attr="aria-label:auto.6634f3070c09" type="button"><img alt="" data-cover-base="cover-2026-11" height="74" loading="lazy" src="/magazine/cover-2026-11.jpg" width="52"/></button>
+<button aria-current="false" aria-label="Mostrar edição Nº 01, outubro de 2026" class="thumb" data-i18n-attr="aria-label:auto.df7628620f93" type="button"><img alt="" data-cover-base="cover-2026-10" height="74" loading="lazy" src="/magazine/cover-2026-10.jpg" width="52"/></button>
 </div>
 </section>
 <footer>
@@ -202,6 +202,11 @@ html[data-theme="light"] img,html[data-theme="light"] video,html[data-theme="lig
       var file=link.getAttribute('data-pdf-base')+'-'+lang+'.pdf';
       link.setAttribute('href','/magazine/'+file);
       link.setAttribute('download',file);
+    });
+    // The cover artwork is localized too: swap it with the same language.
+    document.querySelectorAll('[data-cover-base]').forEach(function(img){
+      var base=img.getAttribute('data-cover-base');
+      img.setAttribute('src','/magazine/'+base+'-'+lang+'.jpg');
     });
   }
   sync();

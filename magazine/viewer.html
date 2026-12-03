@@ -75,7 +75,7 @@ html[data-theme="light"] img,html[data-theme="light"] video,html[data-theme="lig
     '2026-11':{title:'#2 — Novembro 2026 · O Cavalo de General Bots',eyebrow:'// EDIÇÃO #2 · NOVEMBRO 2026',sub:'Sobre software livre, infraestrutura própria e custo zero — e os AI OS que rodam na sua máquina.',file:'general-bots-magazine-2026-11-horse-issue-2'}
   };
   var params=new URLSearchParams(location.search);
-  var issueKey=issues[params.get('issue')]?'2026-10':'2026-11';
+  var issueKey=issues[params.get('issue')]?params.get('issue'):'2026-11';
   var issue=issues[issueKey];
   var ns='magazine.issue'+(issueKey==='2026-10'?'1':'2');
   // Point the header at the per-issue translation keys so the reader language
