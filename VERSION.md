@@ -1,12 +1,24 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.28** (2026-12-03)
+**Current version: 1.7.29** (2026-12-03)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.29 — 2026-12-03
+
+### Added
+- `sitemap.xml` now declares `xhtml:link` alternates for every URL: `pt-BR` (default path), `en`, `it`, `ja` (`/jp/`), `ko` and `ru`, with `x-default` pointing to the English version.
+
+### Fixed
+- `/jp/` is now treated as Japanese everywhere (head detector and `js/i18n.js`), so the path resolves to `ja` instead of falling back to another locale.
+- Homepage asset references are root-relative, so the x-dc runtime, fonts and images load on `/en/`, `/jp/`, `/it/`, `/ko/` and `/ru/` instead of returning HTML for `/en/assets/...`.
+- Deploy verification now checks `/en/`, `/en/blog/`, `/jp/`, `/it/`, `/ko/` and `/ru/`.
 
 ---
 

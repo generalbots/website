@@ -10,7 +10,7 @@ function detect(){
   // A locale path prefix (/it, /en, …) wins over the remembered language so
   // opening /it always selects Italian, regardless of a previous selection.
   var path=(location.pathname.split('/')[1]||'').toLowerCase();
-  if(path==='pt-br')path='pt';
+  if(path==='pt-br')path='pt'; if(path==='jp')path='ja';
   if(LANGS.indexOf(path)>=0)return path;
   var s=null;try{s=localStorage.getItem('gb-lang');}catch(e){}
   return s&&LANGS.indexOf(s)>=0?s:'pt';

@@ -1,35 +1,387 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://generalbots.org/</loc><lastmod>2026-11-26</lastmod><priority>1.0</priority></url>
-  <url><loc>https://generalbots.org/blog/</loc><lastmod>2026-11-26</lastmod><priority>0.8</priority></url>
-  <url><loc>https://generalbots.org/magazine/</loc><lastmod>2026-11-26</lastmod><priority>0.8</priority></url>
-  <url><loc>https://generalbots.org/blog/general-bots-ai-templates/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/llm-boom-is-over/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/llm-myths-2025/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/own-your-authenticator/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/rcs-vs-whatsapp/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/illusion-of-intelligence/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/mcp-is-the-new-api/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/what-is-llm/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/marginalized-e-mail-services/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/saas-hidden-costs/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/digital-twins/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/basic-for-everyone/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/cost-effective-bot-orchestration/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/basic-llm-tools/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/beyond-chatbots/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/carl-vs-wilson/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/deswindonization/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/escape-from-bigtech/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/no-forms/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/sdg-ai/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/the-economic-impact-of-us-tariffs-on-ai/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/blog/why-pragmatismo-selected-open-source/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://generalbots.org/code-signing/</loc><lastmod>2026-11-27</lastmod><priority>0.5</priority></url>
-  <url><loc>https://generalbots.org/responsible-ai/</loc><lastmod>2026-11-27</lastmod><priority>0.5</priority></url>
-  <url><loc>https://generalbots.org/privacy/</loc><lastmod>2026-11-26</lastmod><priority>0.5</priority></url>
-  <url><loc>https://generalbots.org/terms/</loc><lastmod>2026-11-26</lastmod><priority>0.5</priority></url>
-  <url><loc>https://generalbots.org/security/</loc><lastmod>2026-11-26</lastmod><priority>0.5</priority></url>
-  <url><loc>https://generalbots.org/contact/</loc><lastmod>2026-11-26</lastmod><priority>0.5</priority></url>
-  <url><loc>https://generalbots.org/hosting/</loc><lastmod>2026-11-26</lastmod><priority>0.5</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://generalbots.org/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/magazine/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/magazine/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/magazine/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/magazine/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/magazine/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/magazine/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/magazine/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/magazine/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/general-bots-ai-templates/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/general-bots-ai-templates/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/general-bots-ai-templates/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/general-bots-ai-templates/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/general-bots-ai-templates/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/general-bots-ai-templates/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/general-bots-ai-templates/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/general-bots-ai-templates/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/llm-boom-is-over/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/llm-boom-is-over/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/llm-boom-is-over/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/llm-boom-is-over/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/llm-boom-is-over/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/llm-boom-is-over/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/llm-boom-is-over/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/llm-boom-is-over/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/llm-myths-2025/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/llm-myths-2025/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/llm-myths-2025/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/llm-myths-2025/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/llm-myths-2025/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/llm-myths-2025/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/llm-myths-2025/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/llm-myths-2025/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/own-your-authenticator/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/own-your-authenticator/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/own-your-authenticator/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/own-your-authenticator/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/own-your-authenticator/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/own-your-authenticator/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/own-your-authenticator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/own-your-authenticator/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/rcs-vs-whatsapp/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/rcs-vs-whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/rcs-vs-whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/rcs-vs-whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/rcs-vs-whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/rcs-vs-whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/rcs-vs-whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/rcs-vs-whatsapp/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/illusion-of-intelligence/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/illusion-of-intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/illusion-of-intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/illusion-of-intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/illusion-of-intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/illusion-of-intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/illusion-of-intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/illusion-of-intelligence/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/mcp-is-the-new-api/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/mcp-is-the-new-api/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/mcp-is-the-new-api/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/mcp-is-the-new-api/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/mcp-is-the-new-api/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/mcp-is-the-new-api/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/mcp-is-the-new-api/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/mcp-is-the-new-api/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/what-is-llm/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/what-is-llm/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/what-is-llm/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/what-is-llm/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/what-is-llm/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/what-is-llm/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/what-is-llm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/what-is-llm/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/marginalized-e-mail-services/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/marginalized-e-mail-services/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/marginalized-e-mail-services/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/marginalized-e-mail-services/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/marginalized-e-mail-services/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/marginalized-e-mail-services/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/marginalized-e-mail-services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/marginalized-e-mail-services/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/saas-hidden-costs/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/saas-hidden-costs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/saas-hidden-costs/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/saas-hidden-costs/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/saas-hidden-costs/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/saas-hidden-costs/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/saas-hidden-costs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/saas-hidden-costs/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/digital-twins/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/digital-twins/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/digital-twins/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/digital-twins/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/digital-twins/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/digital-twins/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/digital-twins/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/digital-twins/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/basic-for-everyone/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/basic-for-everyone/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/basic-for-everyone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/basic-for-everyone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/basic-for-everyone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/basic-for-everyone/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/basic-for-everyone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/basic-for-everyone/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/cost-effective-bot-orchestration/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/cost-effective-bot-orchestration/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/cost-effective-bot-orchestration/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/cost-effective-bot-orchestration/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/cost-effective-bot-orchestration/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/cost-effective-bot-orchestration/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/cost-effective-bot-orchestration/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/cost-effective-bot-orchestration/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/basic-llm-tools/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/basic-llm-tools/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/basic-llm-tools/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/basic-llm-tools/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/basic-llm-tools/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/basic-llm-tools/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/basic-llm-tools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/basic-llm-tools/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/beyond-chatbots/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/beyond-chatbots/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/beyond-chatbots/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/beyond-chatbots/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/beyond-chatbots/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/beyond-chatbots/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/beyond-chatbots/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/beyond-chatbots/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/carl-vs-wilson/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/carl-vs-wilson/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/carl-vs-wilson/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/carl-vs-wilson/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/carl-vs-wilson/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/carl-vs-wilson/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/carl-vs-wilson/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/carl-vs-wilson/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/deswindonization/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/deswindonization/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/deswindonization/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/deswindonization/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/deswindonization/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/deswindonization/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/deswindonization/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/deswindonization/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/escape-from-bigtech/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/escape-from-bigtech/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/escape-from-bigtech/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/escape-from-bigtech/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/escape-from-bigtech/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/escape-from-bigtech/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/escape-from-bigtech/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/escape-from-bigtech/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/no-forms/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/no-forms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/no-forms/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/no-forms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/no-forms/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/no-forms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/no-forms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/no-forms/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/sdg-ai/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/sdg-ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/sdg-ai/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/sdg-ai/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/sdg-ai/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/sdg-ai/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/sdg-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/sdg-ai/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/the-economic-impact-of-us-tariffs-on-ai/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/the-economic-impact-of-us-tariffs-on-ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/the-economic-impact-of-us-tariffs-on-ai/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/the-economic-impact-of-us-tariffs-on-ai/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/the-economic-impact-of-us-tariffs-on-ai/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/the-economic-impact-of-us-tariffs-on-ai/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/the-economic-impact-of-us-tariffs-on-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/the-economic-impact-of-us-tariffs-on-ai/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/blog/why-pragmatismo-selected-open-source/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/blog/why-pragmatismo-selected-open-source/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/blog/why-pragmatismo-selected-open-source/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/blog/why-pragmatismo-selected-open-source/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/blog/why-pragmatismo-selected-open-source/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/blog/why-pragmatismo-selected-open-source/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/blog/why-pragmatismo-selected-open-source/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/blog/why-pragmatismo-selected-open-source/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/code-signing/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/code-signing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/code-signing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/code-signing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/code-signing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/code-signing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/code-signing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/code-signing/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/responsible-ai/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/responsible-ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/responsible-ai/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/responsible-ai/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/responsible-ai/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/responsible-ai/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/responsible-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/responsible-ai/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/privacy/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/terms/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/terms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/terms/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/security/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/security/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/security/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/security/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/security/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/security/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/security/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/contact/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/contact/"/>
+  </url>
+  <url>
+    <loc>https://generalbots.org/hosting/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://generalbots.org/hosting/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://generalbots.org/en/hosting/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://generalbots.org/it/hosting/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://generalbots.org/jp/hosting/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://generalbots.org/ko/hosting/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://generalbots.org/ru/hosting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://generalbots.org/en/hosting/"/>
+  </url>
 </urlset>
