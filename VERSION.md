@@ -1,12 +1,19 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.33** (2026-12-04)
+**Current version: 1.7.34** (2026-12-04)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.34 — 2026-12-04
+
+### Fixed
+- A translated running head no longer runs into the part that follows it: when “Sommario” is wider than the source “Sumário”, “— continuazione” is pushed right instead of being printed on top of it.
 
 ---
 
