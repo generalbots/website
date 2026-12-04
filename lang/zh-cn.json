@@ -8134,5 +8134,9 @@
   "magazine.issue1.sub": "主权、不可见与零成本 — 《General Bots 杂志》创刊号。",
   "magazine.issue2.title": "第02期 — 2026年11月 · General Bots 之马",
   "magazine.issue2.eyebrow": "// 第02期 · 2026年11月",
-  "magazine.issue2.sub": "关于自由软件、自有基础设施与零成本 — 以及运行在你机器上的 AI OS。"
+  "magazine.issue2.sub": "关于自由软件、自有基础设施与零成本 — 以及运行在你机器上的 AI OS。",
+  "maintainers.luiz.name": "Luiz Olivetti",
+  "maintainers.luiz.role": "CEO · OER Labs",
+  "maintainers.luiz.badge": "GENERAL BOTS HOSTING",
+  "maintainers.luiz.bio": "在里约热内卢领导 OER Labs 和 General Bots Hosting。"
 }

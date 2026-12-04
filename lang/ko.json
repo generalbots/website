@@ -8137,5 +8137,9 @@
   "magazine.issue1.sub": "주권, 불가시성, 제로 비용 — General Bots Magazine 창간호.",
   "magazine.issue2.title": "제02호 — 2026년 11월 · General Bots의 말",
   "magazine.issue2.eyebrow": "// 제02호 · 2026년 11월",
-  "magazine.issue2.sub": "자유 소프트웨어, 자체 인프라, 제로 비용 — 그리고 당신의 기계에서 도는 AI OS."
+  "magazine.issue2.sub": "자유 소프트웨어, 자체 인프라, 제로 비용 — 그리고 당신의 기계에서 도는 AI OS.",
+  "maintainers.luiz.name": "Luiz Olivetti",
+  "maintainers.luiz.role": "CEO · OER Labs",
+  "maintainers.luiz.badge": "GENERAL BOTS HOSTING",
+  "maintainers.luiz.bio": "리우데자네이루에서 OER Labs와 General Bots Hosting을 이끌고 있습니다."
 }

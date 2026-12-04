@@ -8137,5 +8137,9 @@
   "magazine.issue1.sub": "Sovereignty, invisibility and zero cost — the first issue of General Bots Magazine.",
   "magazine.issue2.title": "No. 02 — November 2026 · The Horse of General Bots",
   "magazine.issue2.eyebrow": "// ISSUE NO. 02 · NOVEMBER 2026",
-  "magazine.issue2.sub": "On free software, own infrastructure and zero cost — and the AI OS running on your machine."
+  "magazine.issue2.sub": "On free software, own infrastructure and zero cost — and the AI OS running on your machine.",
+  "maintainers.luiz.name": "Luiz Olivetti",
+  "maintainers.luiz.role": "CEO · OER Labs",
+  "maintainers.luiz.badge": "GENERAL BOTS HOSTING",
+  "maintainers.luiz.bio": "Leads OER Labs and General Bots Hosting in Rio de Janeiro."
 }
