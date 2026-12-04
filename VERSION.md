@@ -1,12 +1,22 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.32** (2026-12-04)
+**Current version: 1.7.33** (2026-12-04)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.33 — 2026-12-04
+
+### Fixed
+- Issue 2 contents in every language: `C.1`/`C.2`/`C.3` are recognized as entry markers, subtitle blocks split on sentence ends, and lines that sit ~30 pt apart stay on their own baselines instead of being compressed into the next entry.
+- Contents titles no longer print double-spaced (`1 2 M CT X SIZE`): a letter-spaced source run is no longer redrawn from the source glyphs, and a kept run keeps the translation's own spacing.
+- Paragraphs are measured on a scratch page and drawn once: `insert_textbox` paints the lines that fit even when it reports “doesn’t fit”, so the old fit loop left overlapping copies (German page 33 and others).
+- A one-line extraction fragment inside a paragraph (the italic `8.Linux` in the contents) is no longer drawn on top of the redrawn line.
 
 ---
 
