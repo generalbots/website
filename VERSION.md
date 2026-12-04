@@ -1,12 +1,21 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.31** (2026-12-03)
+**Current version: 1.7.32** (2026-12-04)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.32 — 2026-12-04
+
+### Fixed
+- Contents pages in every language: entries are anchored on their `#NN` number or on the translated research-note abbreviation (`N.P.`, `N.R.`, `R.N.`), so French, Spanish and English titles no longer bleed into the next entry.
+- Paragraph text is placed from the measured baselines instead of the loose extraction box, so a headline no longer climbs onto the running eyebrow (issue 1, infographic page).
+- A spread element extracted twice (the italic `8.Linux` in a headline) is drawn once; the duplicated run no longer prints over the redrawn line.
 
 ---
 
