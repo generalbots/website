@@ -1,12 +1,26 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.34** (2026-12-04)
+**Current version: 1.7.36** (2026-12-08)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.36 — 2026-12-08
+
+### Fixed
+- Restored the missing root `logo.svg` and `logo-text.svg` assets from the previous repository history (no HTML changes).
+- Replaced `og-generalbots.png` with a language-neutral social preview image (logo-only, no localized text).
+
+## 1.7.35 — 2026-12-06
+
+### Fixed
+- Rebuilt every localized magazine edition: translated paragraphs no longer lose their final lines when another font occupies the page's first font slot, table rows keep their own labels and values, contents entries leave the small “8·Linux” fragment in place, and Japanese, Korean and Chinese bodies keep their real baselines, paragraph spacing and type size instead of collapsing into stacked fragments.
+- The online magazine reader now uses all the height available in the browser window; on phones and embedded webviews its open/download card is compact instead of leaving a large empty frame.
 
 ---
 
