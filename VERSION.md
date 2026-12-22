@@ -20,6 +20,13 @@ page or section, **patch** = content, styling or bug fix.
 
 ---
 
+## 1.7.41 — 2026-12-22
+
+### Changed
+- Recaptured `assets/email/gblite-office-2.jpg` (and refreshed `gblite-office.jpg`) from the live homepage `#oficina` section at 2x: full card with balanced dark margins, no clipping on any side.
+
+---
+
 ## 1.7.40 — 2026-12-22
 
 ### Added
