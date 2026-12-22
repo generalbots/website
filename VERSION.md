@@ -1,12 +1,19 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.39** (2026-12-22)
+**Current version: 1.7.40** (2026-12-22)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.40 — 2026-12-22
+
+### Added
+- Brazilian flag image `assets/email/br-flag.png` for the GB Lite announcement email (replaces the CSS color blocks).
 
 ---
 
