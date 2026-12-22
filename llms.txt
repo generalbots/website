@@ -1,0 +1,33 @@
+# General Bots
+
+> General Bots Lite is an open-source (MIT), local and private AI OS for Windows, macOS and Linux. It combines an assistant, Drive, an agent virtual machine, reusable AI templates and support for local models, your own API keys or a subscription — with no mandatory account.
+
+Key facts:
+- License: MIT (free and open source), made in Brazil.
+- Platforms: Windows, macOS and Linux.
+- Models: run a free local model, bring your own API keys, or use a subscription.
+- Privacy: local-first architecture; self-hosted installs do not require telemetry.
+- Source code: https://github.com/generalbots/generalbots
+
+## Main pages
+
+- [Home](https://generalbots.org/): product overview, download links and feature summary.
+- [Documentation](https://docs.generalbots.org/): installation, configuration and developer guides.
+- [Magazine](https://generalbots.org/magazine/): General Bots Magazine issues in PDF and online reader. Latest: Nº 03 — December 2026 — GB Lite (Portuguese PDF).
+- [Blog](https://generalbots.org/blog/): articles on local AI, data sovereignty, orchestration, privacy and open-source infrastructure.
+- [Hosting](https://generalbots.org/hosting/): self-hosting, partner and dedicated server options.
+- [Responsible AI](https://generalbots.org/responsible-ai/): local data, open-source transparency and human control over models and agents.
+- [Security](https://generalbots.org/security/): security advisories, responsible disclosure and CSAF/OSV feeds.
+- [Code signing](https://generalbots.org/code-signing/): code-signing policy and team roles.
+- [Privacy](https://generalbots.org/privacy/) and [Terms](https://generalbots.org/terms/).
+- [Contact](https://generalbots.org/contact/).
+
+## Magazine issues
+
+- [Nº 03 — December 2026 — GB Lite](https://generalbots.org/magazine/viewer.html?issue=2026-12) — [PDF (Portuguese, 33 pages, 4.5 MB)](https://generalbots.org/magazine/general-bots-magazine-2026-12-gb-lite-issue-3-pt.pdf)
+- [Nº 02 — November 2026 — The Horse of General Bots](https://generalbots.org/magazine/viewer.html?issue=2026-11) — 10 PDF languages.
+- [Nº 01 — October 2026 — Preto & Branco Véio](https://generalbots.org/magazine/viewer.html?issue=2026-10) — 10 PDF languages.
+
+## Languages
+
+The site and its pages are available in Portuguese, English, Italian, Japanese, Korean and Russian at canonical locale paths (`/en/`, `/it/`, `/jp/`, `/ko/`, `/ru/`), with additional UI translations in Spanish, French, German and Simplified Chinese.

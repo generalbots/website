@@ -31,6 +31,27 @@ page or section, **patch** = content, styling or bug fix.
 
 ---
 
+## 1.7.38 — 2026-12-22
+
+### Added
+- Full technical SEO metadata across every indexable page: Open Graph tags with absolute images and dimensions, Twitter/X cards, theme colour, self-referencing canonicals, and `hreflang` alternates for `pt-BR`, `en`, `it`, `ja`, `ko`, `ru` and `x-default`.
+- JSON-LD structured data: enhanced Organization, WebSite and SoftwareApplication on the homepage; Blog and CollectionPage/ItemList on `/blog/`; BlogPosting on every article; Periodical, PublicationIssue and CollectionPage/ItemList on `/magazine/`; WebPage/ContactPage on section pages.
+- Locale-aware head script that rewrites canonical, `og:url`, `og:locale`, hreflang links and JSON-LD `inLanguage` for locale-prefixed paths.
+- Custom `/404.html` (noindex) and `/llms.txt` summary for AI/search discovery.
+
+### Changed
+- Shortened the homepage `<title>` and meta description in all ten locale catalogs to recommended search-result lengths, and expanded the short descriptions for `/privacy/`, `/terms/`, `/contact/`, `/hosting/` and `/security/` in all ten catalogs.
+- Fixed the wrong canonical URLs on `/privacy/`, `/terms/`, `/contact/`, `/hosting/` and `/security/`, which previously pointed to the homepage.
+- Regenerated `sitemap.xml` with all 32 public pages × 6 indexable locale URLs (192 entries) and reciprocal hreflang alternates, refreshed `lastmod` dates.
+- Converted the six largest homepage images and alpha masks to WebP (71 KB–772 KB vs. 341 KB–3.7 MB), cutting about 8 MB of image payload while keeping the original files as fallback.
+- Deploy verification now also covers localized blog/magazine routes, `/llms.txt`, `/404.html`, `/robots.txt` and the language-neutral OG image.
+
+### Fixed
+- Added the missing `lang="pt-BR"` to the homepage `<html>` element.
+- Corrected the magazine page's social-card metadata (cover dimensions, alt text, Twitter card, site name and locale).
+
+---
+
 ## 1.7.37 — 2026-12-21
 
 ### Added
