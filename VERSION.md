@@ -1,12 +1,19 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.38** (2026-12-22)
+**Current version: 1.7.39** (2026-12-22)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.39 — 2026-12-22
+
+### Added
+- Email artwork for the long-form GB Lite announcement in `assets/email/`: homepage section captures `gblite-app.jpg` (Chat/Drive mockup), `gblite-office.jpg` (Oficina/PC verdict table), `gblite-vm.jpg` (virtual machine) and `gblite-engines.jpg` (privacy ladder).
 
 ---
 
