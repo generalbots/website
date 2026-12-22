@@ -72,12 +72,13 @@ html[data-theme="light"] img,html[data-theme="light"] video,html[data-theme="lig
   var LANGS=["pt","en","es","fr","de","ja","zh-cn","it","ko","ru"];
   var issues={
     '2026-10':{title:'Nº 01 — Outubro 2026 · Preto & Branco Véio',eyebrow:'// Nº 01 · OUTUBRO 2026 · PRIMEIRA EDIÇÃO',sub:'Soberania, invisibilidade e custo zero — a primeira edição da General Bots Magazine.',file:'general-bots-magazine-2026-10-black-white-issue-1'},
-    '2026-11':{title:'#2 — Novembro 2026 · O Cavalo de General Bots',eyebrow:'// EDIÇÃO #2 · NOVEMBRO 2026',sub:'Sobre software livre, infraestrutura própria e custo zero — e os AI OS que rodam na sua máquina.',file:'general-bots-magazine-2026-11-horse-issue-2'}
+    '2026-11':{title:'#2 — Novembro 2026 · O Cavalo de General Bots',eyebrow:'// EDIÇÃO #2 · NOVEMBRO 2026',sub:'Sobre software livre, infraestrutura própria e custo zero — e os AI OS que rodam na sua máquina.',file:'general-bots-magazine-2026-11-horse-issue-2'},
+    '2026-12':{title:'Nº 03 — Dezembro 2026 · GB Lite',eyebrow:'// EDIÇÃO Nº 03 · DEZEMBRO 2026 · EDIÇÃO DE LANÇAMENTO',sub:'O assistente de IA que roda no seu computador. Edição especial de lançamento com 1,1 milhão de linhas de Rust, 72 apps e licença MIT. PDF em português.',file:'general-bots-magazine-2026-12-gb-lite-issue-3',langs:['pt']}
   };
   var params=new URLSearchParams(location.search);
-  var issueKey=issues[params.get('issue')]?params.get('issue'):'2026-11';
+  var issueKey=issues[params.get('issue')]?params.get('issue'):'2026-12';
   var issue=issues[issueKey];
-  var ns='magazine.issue'+(issueKey==='2026-10'?'1':'2');
+  var ns='magazine.issue'+(issueKey==='2026-10'?'1':issueKey==='2026-11'?'2':'3');
   // Point the header at the per-issue translation keys so the reader language
   // wins over the Portuguese fallback written below.
   [['eyebrow','eyebrow'],['title','title'],['sub','sub']].forEach(function(pair){
@@ -99,12 +100,18 @@ html[data-theme="light"] img,html[data-theme="light"] video,html[data-theme="lig
     return LANGS.indexOf(stored)>=0?stored:'pt';
   }
   var select=document.getElementById('pdfLang');
+  var available=(issue.langs&&issue.langs.length)?issue.langs:LANGS;
+  Array.prototype.forEach.call(select.options,function(opt){
+    var ok=available.indexOf(opt.value)>=0;
+    opt.disabled=!ok; opt.hidden=!ok;
+  });
   var lang=params.get('pdflang');
-  if(LANGS.indexOf(lang)<0)lang=uiLang();
+  if(available.indexOf(lang)<0)lang=uiLang();
+  if(available.indexOf(lang)<0)lang=available[0];
   select.value=lang;
 
   function apply(){
-    lang=LANGS.indexOf(select.value)>=0?select.value:'pt';
+    lang=available.indexOf(select.value)>=0?select.value:available[0];
     var file=issue.file+'-'+lang+'.pdf';
     var url='/magazine/'+file;
     var dl=document.getElementById('download');
@@ -137,6 +144,7 @@ html[data-theme="light"] img,html[data-theme="light"] video,html[data-theme="lig
   window.addEventListener('gb-language',function(){
     if(params.get('pdflang'))return;
     var next=uiLang();
+    if(available.indexOf(next)<0)next=available[0];
     if(next!==select.value){select.value=next;apply();}
   });
 })();

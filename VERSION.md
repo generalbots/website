@@ -1,12 +1,24 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.36** (2026-12-08)
+**Current version: 1.7.37** (2026-12-21)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.37 — 2026-12-21
+
+### Added
+- General Bots Magazine Nº 03 — December 2026 — GB Lite is now featured on `/magazine/` and in the online reader (`?issue=2026-12`), using the supplied HQ PDF and a cover rendered from its first page.
+- The reader now limits the PDF-language picker to languages actually shipped for an issue. Issue 3 is Portuguese-only for now; `data-pdf-langs` and `data-cover-langs` fall back to the Portuguese PDF and cover on other locales.
+
+### Changed
+- The magazine masthead and carousel now show three editions (October–December 2026), with December first. November and October slide labels, thumbnail labels, the meta description and `og:image` were updated.
+- Issue 3 title, eyebrow, description, cover alt text and carousel labels were added to all ten locale catalogs; the edition count, date range and November/October carousel labels were updated in all ten.
 
 ---
 
