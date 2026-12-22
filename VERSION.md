@@ -1,12 +1,19 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.37** (2026-12-21)
+**Current version: 1.7.38** (2026-12-22)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.38 — 2026-12-22
+
+### Added
+- Email hero art for the General Bots Lite announcement in `assets/email/`: `gblite-hero.jpg` (dark prism and glass gears rendered from the homepage `gb-prism-hero`) and `gb-logo-white.png` (white GB mark for dark backgrounds).
 
 ---
 
