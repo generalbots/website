@@ -1,12 +1,22 @@
 # Version history — generalbots.org
 
-**Current version: 1.7.40** (2026-12-22)
+**Current version: 1.7.41** (2026-12-22)
 
 This file tracks every change made to the website. Per `AGENTS.md`, any change to
 this repository must bump the version and add an entry here in the same commit.
 
 Versioning: **major** = redesign / breaking navigation change, **minor** = new
 page or section, **patch** = content, styling or bug fix.
+
+---
+
+## 1.7.41 — 2026-12-22
+
+### Added
+- Site-wide GoatCounter analytics (`https://pragmatismo.goatcounter.com/count`, `https://gc.zgo.at/count.js`) in the shared page footer across all 34 HTML pages, including the homepage, blog, magazine, reader, section pages and 404.
+
+### Changed
+- Deploy verification now checks that the homepage includes the GoatCounter tag.
 
 ---
 

@@ -75,3 +75,4 @@ jobs:
             test "$code" = "200"
           done
           curl -sf --max-time 30 https://generalbots.org/ | grep -q "General Bots Lite"
+          curl -sf --max-time 30 https://generalbots.org/ | grep -q "pragmatismo.goatcounter.com/count"
